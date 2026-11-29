@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 28 Nov 2026 15:31 UTC (28 Nov 2026 08:56 UTC)
-# Version: 2026.1128.0856.10
+# Last modified: 29 Nov 2026 15:33 UTC (28 Nov 2026 15:51 UTC)
+# Version: 2026.1128.1551.28
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3575
+# Number of entries: 3576
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -3366,6 +3366,7 @@ local=/mabuktogel.builders/
 local=/mabuktogel.business/
 local=/mabuktogel.cards/
 local=/mabuktogel.creditcard/
+local=/mabuktogel.degree/
 local=/mabuktogel.enterprises/
 local=/mabuktogel.immobilien/
 local=/mabuktogel.limited/

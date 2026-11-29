@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 28 Nov 2026 15:31 UTC (28 Nov 2026 08:56 UTC)
-! Version: 2026.1128.0856.35
+! Last modified: 29 Nov 2026 15:33 UTC (29 Nov 2026 08:56 UTC)
+! Version: 2026.1129.0856.10
 ! Syntax: AdBlock
-! Number of entries: 282
+! Number of entries: 287
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -65,6 +65,7 @@
 ||waterfox-ohttp-relay.fastly-edge.com^
 ||ns1.fdn.fr^
 ||doh.ffmuc.net^
+||doh.flashstart.com^
 ||dns.gamban.com^
 ||moph.go.th^
 ||dns.google.com^
@@ -77,6 +78,7 @@
 ||mask-canary.icloud.com^
 ||mask-h2.icloud.com^
 ||http-dns.imoim.net^
+||apidns.kwd.inkuai.com^
 ||httpdns.kwd.inkuai.com^
 ||dns.iqiyi.com^
 ||doh.iqiyi.com^
@@ -95,6 +97,7 @@
 ||httpdns.n.netease.com^
 ||httpdns-sdk.n.netease.com^
 ||dns.nextdns.io^
+||edge.nextdns.io^
 ||steering.nextdns.io^
 ||odvr.nic.cz^
 ||dns.njal.la^
@@ -120,11 +123,13 @@
 ||dns12.quad9.net^
 ||dns9.quad9.net^
 ||dnspub.restena.lu^
+||dns.rubyfish.cn^
 ||httpdns.n.shifen.com^
 ||doh-01.spectrum.com^
 ||doh-02.spectrum.com^
 ||dns.stormycloud.org^
 ||dns.surfsharkdns.com^
+||dns.switch.ch^
 ||ibksturm.synology.me^
 ||dns.t-ipnet.de^
 ||homenet.telecomitalia.it^
