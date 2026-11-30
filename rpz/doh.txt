@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1795881060 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796029860 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Nov 2026 15:33 UTC (28 Nov 2026 15:51 UTC)
-; Version: 2026.1128.1551.28
+; Last modified: 30 Nov 2026 19:12 UTC (30 Nov 2026 09:11 UTC)
+; Version: 2026.1130.0911.41
 ; Syntax: RPZ
-; Number of entries: 7152
+; Number of entries: 7134
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -1042,8 +1042,6 @@ doh.us.dnswarden.com CNAME .
 *.doh.us.dnswarden.com CNAME .
 dnswebvsn.com CNAME .
 *.dnswebvsn.com CNAME .
-family.dns.doubleangels.com CNAME .
-*.family.dns.doubleangels.com CNAME .
 douglaster.com CNAME .
 *.douglaster.com CNAME .
 de-adguard.dr3ff1c13nt.com CNAME .
@@ -1828,8 +1826,8 @@ dns.stirringphoto.com CNAME .
 *.dns.stirringphoto.com CNAME .
 dns.streamsmoke.com CNAME .
 *.dns.streamsmoke.com CNAME .
-www.vpn.stroialliance.com CNAME .
-*.www.vpn.stroialliance.com CNAME .
+vpn.stroialliance.com CNAME .
+*.vpn.stroialliance.com CNAME .
 la-doh.stuptech.com CNAME .
 *.la-doh.stuptech.com CNAME .
 sunnygyl.com CNAME .
@@ -2866,8 +2864,6 @@ x.laoban.fun CNAME .
 *.x.laoban.fun CNAME .
 adhome.maige.fun CNAME .
 *.adhome.maige.fun CNAME .
-pcgo.fun CNAME .
-*.pcgo.fun CNAME .
 dns.syang.fun CNAME .
 *.dns.syang.fun CNAME .
 dns.zky666.fun CNAME .
@@ -3756,8 +3752,6 @@ dns.kusoneko.moe CNAME .
 *.dns.kusoneko.moe CNAME .
 dns.kuuhaku.moe CNAME .
 *.dns.kuuhaku.moe CNAME .
-naganohara-yoimiya.momokko.moe CNAME .
-*.naganohara-yoimiya.momokko.moe CNAME .
 1.dns.noridev.moe CNAME .
 *.1.dns.noridev.moe CNAME .
 2.dns.noridev.moe CNAME .
@@ -5150,14 +5144,8 @@ dns.wantfreedom.eu.org CNAME .
 *.dns.wantfreedom.eu.org CNAME .
 yanggan.eu.org CNAME .
 *.yanggan.eu.org CNAME .
-pan.yuhui.eu.org CNAME .
-*.pan.yuhui.eu.org CNAME .
-t.yuhui.eu.org CNAME .
-*.t.yuhui.eu.org CNAME .
-v.yuhui.eu.org CNAME .
-*.v.yuhui.eu.org CNAME .
-www.yuhui.eu.org CNAME .
-*.www.yuhui.eu.org CNAME .
+yuhui.eu.org CNAME .
+*.yuhui.eu.org CNAME .
 extratv.org CNAME .
 *.extratv.org CNAME .
 dns.faked.org CNAME .
@@ -6536,8 +6524,6 @@ adguard.doranpierst.com.tr CNAME .
 *.adguard.doranpierst.com.tr CNAME .
 dns.polatarasan.com.tr CNAME .
 *.dns.polatarasan.com.tr CNAME .
-dns.sktr.com.tr CNAME .
-*.dns.sktr.com.tr CNAME .
 dns-one.lins.co.tt CNAME .
 *.dns-one.lins.co.tt CNAME .
 dns-three.lins.co.tt CNAME .
@@ -6712,8 +6698,6 @@ dns-privacy.puregeni.us CNAME .
 *.dns-privacy.puregeni.us CNAME .
 dns-uk.puregeni.us CNAME .
 *.dns-uk.puregeni.us CNAME .
-jpser.ra3.us CNAME .
-*.jpser.ra3.us CNAME .
 adguard.ro0t.us CNAME .
 *.adguard.ro0t.us CNAME .
 dns.scott-smith.us CNAME .
@@ -7108,8 +7092,6 @@ dns.sainternet.xyz CNAME .
 *.dns.sainternet.xyz CNAME .
 adguard.servernation.xyz CNAME .
 *.adguard.servernation.xyz CNAME .
-adguard.spankula.xyz CNAME .
-*.adguard.spankula.xyz CNAME .
 ag.ssrahul96.xyz CNAME .
 *.ag.ssrahul96.xyz CNAME .
 doh.sublime9.xyz CNAME .

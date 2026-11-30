@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 29 Nov 2026 15:33 UTC (28 Nov 2026 15:51 UTC)
-# Version: 2026.1128.1551.28
+# Last modified: 30 Nov 2026 19:12 UTC (30 Nov 2026 09:11 UTC)
+# Version: 2026.1130.0911.41
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3576
+# Number of entries: 3567
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -604,7 +604,6 @@ local=/dns.redhosting.com.ar/
 local=/host94.rheingold.com.ua/
 local=/dns.rkjha.com.np/
 local=/cloud.securifi.com.my/
-local=/dns.sktr.com.tr/
 local=/dns.snaketech.com.br/
 local=/adg.spacework.com.mx/
 local=/doh.viatech.com.tw/
@@ -978,7 +977,6 @@ local=/doh.domreg.lt/
 local=/takhtakh.domyah.net/
 local=/dns.doserver.top/
 local=/dns.dotnet.win/
-local=/family.dns.doubleangels.com/
 local=/dotserver.douyucdn.cn/
 local=/dns35.allone.dpdns.org/
 local=/adguard.llf520.dpdns.org/
@@ -1192,10 +1190,6 @@ local=/arashi.net.eu.org/
 local=/v3.passby.eu.org/
 local=/kr.pigs.eu.org/
 local=/dns.wantfreedom.eu.org/
-local=/pan.yuhui.eu.org/
-local=/t.yuhui.eu.org/
-local=/v.yuhui.eu.org/
-local=/www.yuhui.eu.org/
 local=/ad-blocking.eu.org/
 local=/adguard-dns.eu.org/
 local=/arashi.eu.org/
@@ -1210,6 +1204,7 @@ local=/sukidayo.eu.org/
 local=/tartanbahn.eu.org/
 local=/v2rich.eu.org/
 local=/yanggan.eu.org/
+local=/yuhui.eu.org/
 local=/exns1.exalto.nu/
 local=/dns.exhome.pl/
 local=/adguard.eximpius.xyz/
@@ -1951,7 +1946,6 @@ local=/ps1.modr.club/
 local=/doh.us.moe.tips/
 local=/adguard.mokocup.dev/
 local=/dns.molinero.dev/
-local=/naganohara-yoimiya.momokko.moe/
 local=/dns.momou.ch/
 local=/zrh1-ns01.monzoon.net/
 local=/dns.moog.sh/
@@ -2446,7 +2440,6 @@ local=/resolver.r0cket.net/
 local=/ad.r60.pl/
 local=/resolve2.r9x.cc/
 local=/h.ra3.in/
-local=/jpser.ra3.us/
 local=/dns.rabbitdns.org/
 local=/family.rabbitdns.org/
 local=/security.rabbitdns.org/
@@ -2651,7 +2644,6 @@ local=/ns.solutics.ec/
 local=/ns.solutionsbest.de/
 local=/388024.vm.spacecore.network/
 local=/adguard.spaceindex.net/
-local=/adguard.spankula.xyz/
 local=/lomoff.spb.ru/
 local=/wifrousl.spdns.de/
 local=/doh-01.spectrum.com/
@@ -2686,7 +2678,7 @@ local=/adguard.strafer.dk/
 local=/adguard.streamlas.fr/
 local=/dns.streamsmoke.com/
 local=/dns.streamvine.app/
-local=/www.vpn.stroialliance.com/
+local=/vpn.stroialliance.com/
 local=/dns.struchkov.dev/
 local=/dns.stud.cloud/
 local=/la-doh.stuptech.com/
@@ -3431,7 +3423,6 @@ local=/padermail.net/
 local=/paradise-human.shop/
 local=/pashagame456.com/
 local=/paskam.xyz/
-local=/pcgo.fun/
 local=/pdnssrvagh.online/
 local=/pepetio.xyz/
 local=/pers-dns.com/
