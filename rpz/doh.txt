@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796372040 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796458800 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 04 Dec 2026 14:51 UTC (04 Dec 2026 08:14 UTC)
-; Version: 2026.1204.0814.55
+; Last modified: 05 Dec 2026 15:37 UTC (05 Dec 2026 08:20 UTC)
+; Version: 2026.1205.0820.54
 ; Syntax: RPZ
-; Number of entries: 7254
+; Number of entries: 7262
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -1106,6 +1106,8 @@ dns01.enginyring.com CNAME .
 *.dns01.enginyring.com CNAME .
 dns02.enginyring.com CNAME .
 *.dns02.enginyring.com CNAME .
+dns.enzonix.com CNAME .
+*.dns.enzonix.com CNAME .
 adguard.eoghan-net.com CNAME .
 *.adguard.eoghan-net.com CNAME .
 adguard2.eoghan-net.com CNAME .
@@ -1918,6 +1920,8 @@ dns.umbrella.com CNAME .
 *.dns.umbrella.com CNAME .
 doh.umbrella.com CNAME .
 *.doh.umbrella.com CNAME .
+xyz01-srv.unrulycitizen.com CNAME .
+*.xyz01-srv.unrulycitizen.com CNAME .
 doh.unveildns.com CNAME .
 *.doh.unveildns.com CNAME .
 dns.uplenk.com CNAME .
@@ -2534,6 +2538,8 @@ dns.tesem.dog CNAME .
 *.dns.tesem.dog CNAME .
 ns.solutics.ec CNAME .
 *.ns.solutics.ec CNAME .
+imaal.byu.edu CNAME .
+*.imaal.byu.edu CNAME .
 cluster-0.gac.edu CNAME .
 *.cluster-0.gac.edu CNAME .
 cluster-1.gac.edu CNAME .
@@ -2950,6 +2956,8 @@ mail.data.haus CNAME .
 *.mail.data.haus CNAME .
 ns.data.haus CNAME .
 *.ns.data.haus CNAME .
+doh.haus CNAME .
+*.doh.haus CNAME .
 adguard.yare.hk CNAME .
 *.adguard.yare.hk CNAME .
 adguard01.colocity.host CNAME .
@@ -4294,8 +4302,6 @@ adguard2.leadmon.net CNAME .
 *.adguard2.leadmon.net CNAME .
 dns.liberador.net CNAME .
 *.dns.liberador.net CNAME .
-adgaurd.lingmont.net CNAME .
-*.adgaurd.lingmont.net CNAME .
 africadns1.liquidtelecom.net CNAME .
 *.africadns1.liquidtelecom.net CNAME .
 africadns2.liquidtelecom.net CNAME .
@@ -5162,6 +5168,8 @@ akhilkalwakurthy.dyndns.org CNAME .
 *.akhilkalwakurthy.dyndns.org CNAME .
 ueni.dyndns.org CNAME .
 *.ueni.dyndns.org CNAME .
+dyne.org CNAME .
+*.dyne.org CNAME .
 dns.electrotm.org CNAME .
 *.dns.electrotm.org CNAME .
 ad-blocking.eu.org CNAME .
@@ -6446,6 +6454,8 @@ ib.systems CNAME .
 *.ib.systems CNAME .
 3jjxxl.tech CNAME .
 *.3jjxxl.tech CNAME .
+dns.conversoempire.tech CNAME .
+*.dns.conversoempire.tech CNAME .
 dns.cybertonic.tech CNAME .
 *.dns.cybertonic.tech CNAME .
 dns.daarrk.tech CNAME .
@@ -7174,8 +7184,6 @@ adg.lintasjrg.xyz CNAME .
 *.adg.lintasjrg.xyz CNAME .
 lukscasino-542-tr.xyz CNAME .
 *.lukscasino-542-tr.xyz CNAME .
-lukscasino-929-tr.xyz CNAME .
-*.lukscasino-929-tr.xyz CNAME .
 dns.maolaohei.xyz CNAME .
 *.dns.maolaohei.xyz CNAME .
 maqgie.xyz CNAME .
