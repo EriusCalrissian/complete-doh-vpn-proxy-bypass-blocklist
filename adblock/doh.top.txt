@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 05 Dec 2026 15:37 UTC (05 Dec 2026 08:21 UTC)
-! Version: 2026.1205.0821.00
+! Last modified: 06 Dec 2026 15:39 UTC (06 Dec 2026 08:24 UTC)
+! Version: 2026.1206.0824.39
 ! Syntax: AdBlock
-! Number of entries: 278
+! Number of entries: 279
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -37,6 +37,7 @@
 ||nvi-dns.bitdefender.net^
 ||ore-dns.bitdefender.net^
 ||tky-dns.bitdefender.net^
+||doh-ch.blahdns.com^
 ||doh-de.blahdns.com^
 ||doh-fi.blahdns.com^
 ||doh-jp.blahdns.com^
@@ -93,6 +94,7 @@
 ||dns.aa.net.uk^
 ||ns.net.kg^
 ||httpdns.n.netease.com^
+||httpdns-sdk.n.netease.com^
 ||dns.nextdns.io^
 ||steering.nextdns.io^
 ||odvr.nic.cz^
@@ -102,6 +104,7 @@
 ||doh.opendns.com^
 ||familyshield.opendns.com^
 ||resolver1.opendns.com^
+||resolver1-fs.opendns.com^
 ||resolver2.opendns.com^
 ||sandbox.opendns.com^
 ||httpdns.ocloud.oppomobile.com^
@@ -125,7 +128,6 @@
 ||dns.surfsharkdns.com^
 ||dns.switch.ch^
 ||ibksturm.synology.me^
-||dns.t-ipnet.de^
 ||homenet.telecomitalia.it^
 ||sdkconfig.tlivedns.com^
 ||dns.umbrella.com^
@@ -248,7 +250,6 @@
 ||o1.lt^
 ||openbld.net^
 ||paradise-human.shop^
-||pashagame456.com^
 ||pepetio.xyz^
 ||pm7051-br.xyz^
 ||polisitogel.contractors^
