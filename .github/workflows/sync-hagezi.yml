@@ -3,10 +3,11 @@ name: Sync Hagezi DoH lists
 on:
   schedule:
     # Upstream (GitHub) publishes ~3x/day, clustered around 08:00, 15:00 and
-    # 23:00 UTC (within ~30 min past the hour). Run ~30-50 min after each cluster
+    # 23:00 UTC (within ~30 min past the hour). Run ~35 min after each cluster
     # so the new build is committed and available on raw.githubusercontent.com.
-    # Matches the lists' "Expires: 8 hours" hint.
-    - cron: "0 0,9,16 * * *"
+    # The :07 offset avoids the top-of-hour spike when GitHub's scheduler is
+    # busiest. Matches the lists' "Expires: 8 hours" hint.
+    - cron: "7 0,9,16 * * *"
   workflow_dispatch:
 
 concurrency:

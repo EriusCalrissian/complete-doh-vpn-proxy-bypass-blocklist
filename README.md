@@ -60,7 +60,7 @@ https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-
 
 ## How it works
 
-A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](scripts/sync.sh) three times a day at 00:00, 09:00 and 16:00 UTC, shortly after upstream's own GitHub builds (which land around 23:00, 08:00 and 15:00 UTC), or manually via **Actions → Sync Hagezi DoH lists → Run workflow**. It:
+A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](scripts/sync.sh) three times a day at 00:07, 09:07 and 16:07 UTC, shortly after upstream's own GitHub builds (which land around 23:00, 08:00 and 15:00 UTC). The off-hour `:07` offset avoids the top-of-hour spike when GitHub's scheduler is busiest. You can also run it manually via **Actions → Sync Hagezi DoH lists → Run workflow**. It:
 
 1. downloads the upstream lists (file paths match upstream),
 2. resolves `dnsbunker.org`'s IPv4 address over DoH (so the result doesn't depend on the runner's own DNS, which these lists may filter),
