@@ -8,7 +8,7 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 08 Dec 2026 18:26 UTC (08 Dec 2026 08:02 UTC)
+! Last modified: 09 Dec 2026 08:49 UTC (08 Dec 2026 08:02 UTC)
 ! Version: 2026.1208.0802.09
 ! Syntax: AdBlock
 ! Number of entries: 305

@@ -8,6 +8,9 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 UPSTREAM_BASE="${UPSTREAM_BASE:-https://raw.githubusercontent.com/hagezi/dns-blocklists/main}"
 DOMAIN="dnsbunker.org"
+# DoH resolver used to look up the domain's IPs at sync time. The runner's own
+# plain DNS may itself be filtered by these lists, so resolve over HTTPS.
+DOH_RESOLVER="${DOH_RESOLVER:-https://8.8.8.8/resolve}"
 CURL_OPTS=( -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 120 )
 
 REPO_URL="https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist"
@@ -26,6 +29,8 @@ FILES=(
   "wildcard/doh.txt"
   "rpz/doh-vpn-proxy-bypass.txt"
   "rpz/doh.txt"
+  "ips/doh.txt"
+  "adblock/doh-ips.txt"
 )
 
 STAGE=""
@@ -39,6 +44,8 @@ trap cleanup EXIT
 list_format() {
   local path="$1"
   case "$path" in
+    adblock/doh-ips.txt) echo "adblock-ips" ;;
+    ips/*) echo "ips" ;;
     adblock/*) echo "adblock" ;;
     dnsmasq/*) echo "dnsmasq" ;;
     wildcard/*-onlydomains.txt) echo "onlydomains" ;;
@@ -51,9 +58,55 @@ list_format() {
   esac
 }
 
+# True for IP-based lists, which upstream ships with no header and which carry
+# dnsbunker.org's resolved IP(s) rather than the domain itself.
+is_ip_format() {
+  case "$1" in
+    ips|adblock-ips) return 0 ;;
+    *) return 1 ;;
+  esac
+}
+
+# Resolve the domain's IPv4 addresses over DoH (JSON API). Prints one IP per
+# line, sorted and de-duplicated. Upstream's IP lists are IPv4-only, so AAAA is
+# intentionally skipped to match them.
+RESOLVED_IPS_CACHE=""
+resolve_ipv4() {
+  local domain="$1"
+  local raw
+  local ips
+
+  if [[ -n "$RESOLVED_IPS_CACHE" ]]; then
+    printf '%s\n' "$RESOLVED_IPS_CACHE"
+    return 0
+  fi
+
+  raw="$(curl "${CURL_OPTS[@]}" -H 'accept: application/dns-json' \
+    "${DOH_RESOLVER}?name=${domain}&type=A" 2>/dev/null)" || {
+    echo "error: DoH lookup for ${domain} failed" >&2
+    return 1
+  }
+
+  # Pull the "data" field of every A answer (type 1). No jq dependency.
+  ips="$(printf '%s' "$raw" \
+    | tr ',' '\n' \
+    | grep -Eo '"data":[[:space:]]*"[0-9]{1,3}(\.[0-9]{1,3}){3}"' \
+    | grep -Eo '[0-9]{1,3}(\.[0-9]{1,3}){3}' \
+    | sort -u)"
+
+  if [[ -z "$ips" ]]; then
+    echo "error: no IPv4 address resolved for ${domain}" >&2
+    return 1
+  fi
+
+  RESOLVED_IPS_CACHE="$ips"
+  printf '%s\n' "$ips"
+}
+
 # Required marker line(s) for a format (one per line).
 markers_for() {
   local format="$1"
+  local ip
   case "$format" in
     adblock) printf '%s\n' "||${DOMAIN}^" ;;
     dnsmasq) printf '%s\n' "local=/${DOMAIN}/" ;;
@@ -63,13 +116,25 @@ markers_for() {
       printf '%s\n' "${DOMAIN} CNAME ."
       printf '%s\n' "*.${DOMAIN} CNAME ."
       ;;
+    ips)
+      while IFS= read -r ip; do
+        [[ -z "$ip" ]] && continue
+        printf '%s\n' "$ip"
+      done < <(resolve_ipv4 "$DOMAIN")
+      ;;
+    adblock-ips)
+      while IFS= read -r ip; do
+        [[ -z "$ip" ]] && continue
+        printf '%s\n' "||${ip}^"
+      done < <(resolve_ipv4 "$DOMAIN")
+      ;;
   esac
 }
 
 local_comment_for() {
   local format="$1"
   case "$format" in
-    adblock) printf '%s\n' "! Local append: dnsbunker.org (complete-doh-vpn-proxy-bypass-blocklist)" ;;
+    adblock|adblock-ips) printf '%s\n' "! Local append: dnsbunker.org (complete-doh-vpn-proxy-bypass-blocklist)" ;;
     rpz) printf '%s\n' "; Local append: dnsbunker.org (complete-doh-vpn-proxy-bypass-blocklist)" ;;
     *) printf '%s\n' "# Local append: dnsbunker.org (complete-doh-vpn-proxy-bypass-blocklist)" ;;
   esac
@@ -78,7 +143,7 @@ local_comment_for() {
 comment_prefix_for() {
   local format="$1"
   case "$format" in
-    adblock) printf '%s' "!" ;;
+    adblock|adblock-ips) printf '%s' "!" ;;
     rpz) printf '%s' ";" ;;
     *) printf '%s' "#" ;;
   esac
@@ -226,6 +291,7 @@ update_readme_counts() {
 
   for rel in "${FILES[@]}"; do
     [[ "$rel" == adblock/* ]] || continue
+    [[ "$rel" == adblock/doh-ips.txt ]] && continue
     n="$(entry_count "${ROOT}/${rel}")" || continue
     awk -v link="/${rel})" -v n="$n" '
       index($0, "| ") == 1 && index($0, link) { sub(/^\| [0-9]+ \|/, "| " n " |") }
@@ -307,7 +373,10 @@ fetch_and_transform() {
 
   normalize_to "$tmp" <"$raw"
   added="$(append_missing "$tmp" "$format")"
-  rewrite_header "$tmp" "$rel" "$format"
+  # IP lists ship from upstream with no header, so there is nothing to rewrite.
+  if ! is_ip_format "$format"; then
+    rewrite_header "$tmp" "$rel" "$format"
+  fi
   mv "$tmp" "$dest"
   echo "Wrote ${rel} (appended ${added} marker(s) onto upstream)"
 }
@@ -340,6 +409,13 @@ main() {
 
   STAGE="$(mktemp -d "${TMPDIR:-/tmp}/hagezi-sync.XXXXXX")"
   mkdir -p "${STAGE}/out"
+
+  # Resolve the domain's IP(s) once up front so a lookup failure aborts the sync
+  # before any file is written, instead of silently skipping the IP append.
+  # Assigning to the cache var in this (parent) shell makes later lookups free.
+  echo "Resolving ${DOMAIN} over DoH ..."
+  RESOLVED_IPS_CACHE="$(resolve_ipv4 "$DOMAIN")"
+  printf '%s\n' "$RESOLVED_IPS_CACHE" | sed 's/^/  /'
 
   for rel in "${FILES[@]}"; do
     fetch_and_transform "$rel" "${STAGE}/out"
