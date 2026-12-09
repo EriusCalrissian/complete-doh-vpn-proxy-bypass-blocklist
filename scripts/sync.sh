@@ -15,6 +15,9 @@ CURL_OPTS=( -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 120 
 
 REPO_URL="https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist"
 UPSTREAM_URL="https://github.com/hagezi/dns-blocklists"
+# Client refetch hint, matched to the sync cadence (every 8 hours; see the
+# cron in .github/workflows/sync-hagezi.yml). Overrides upstream's own value.
+EXPIRES="8 hours"
 NOW="$(LC_ALL=C date -u '+%d %b %Y %H:%M UTC')"
 
 FILES=(
@@ -173,7 +176,7 @@ header_text_for() {
   esac
 }
 
-# Replace upstream identity fields with this repo's; keep upstream date in "Last modified".
+# Replace upstream identity fields with this repo's; set "Last modified" to this sync's UTC time.
 rewrite_header() {
   local file="$1"
   local rel="$2"
@@ -197,6 +200,7 @@ rewrite_header() {
     -v lic="${REPO_URL}/blob/main/LICENSE" \
     -v issues="${REPO_URL}/issues" \
     -v disc="${REPO_URL}/blob/main/README.md#disclaimer" \
+    -v expires="${EXPIRES}" \
     -v now="${NOW}" '
     NR <= 30 && index($0, p " ") == 1 {
       rest = substr($0, length(p) + 2)
@@ -207,10 +211,9 @@ rewrite_header() {
       if (rest ~ /^License:/)     { print p " License: " lic; next }
       if (rest ~ /^Issues:/)      { print p " Issues: " issues; next }
       if (rest ~ /^Disclaimer:/)  { print p " Disclaimer: " disc; next }
+      if (rest ~ /^Expires:/)     { print p " Expires: " expires; next }
       if (rest ~ /^Last modified:/) {
-        orig = rest
-        sub(/^Last modified:[[:space:]]*/, "", orig)
-        print p " Last modified: " now " (" orig ")"
+        print p " Last modified: " now
         next
       }
     }

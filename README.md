@@ -1,10 +1,10 @@
 # Complete DoH/VPN/Proxy Bypass Blocklist
 
-[![Daily sync](https://img.shields.io/github/actions/workflow/status/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/sync-hagezi.yml?branch=main&label=daily%20sync)](https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/actions/workflows/sync-hagezi.yml)
+[![Sync](https://img.shields.io/github/actions/workflow/status/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/sync-hagezi.yml?branch=main&label=sync)](https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/actions/workflows/sync-hagezi.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist)](https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/commits/main)
 
-[HaGeZi's](https://github.com/hagezi/dns-blocklists) DoH/VPN/Tor/Proxy Bypass lists, mirrored daily, plus the one domain upstream leaves out: [`dnsbunker.org`](https://dnsbunker.org/) (see [this Issue](https://github.com/hagezi/dns-blocklists/issues/12316).
+[HaGeZi's](https://github.com/hagezi/dns-blocklists) DoH/VPN/Tor/Proxy Bypass lists, mirrored every 8 hours, plus the one domain upstream leaves out: [`dnsbunker.org`](https://dnsbunker.org/) (see [this Issue](https://github.com/hagezi/dns-blocklists/issues/12316).
 That domain runs its own DoH resolver (`https://dnsbunker.org/dns-query`), so without it anyone can still bypass your DNS. Upstream [declined to add it](https://github.com/hagezi/dns-blocklists/issues/12316) because HaGeZi hosts mirrors and tools on its subdomains.
 
 ## Quick start
@@ -60,12 +60,12 @@ https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-
 
 ## How it works
 
-A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](scripts/sync.sh) daily at 06:17 UTC, or manually via **Actions → Sync Hagezi DoH lists → Run workflow**. It:
+A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](scripts/sync.sh) three times a day at 00:00, 09:00 and 16:00 UTC, shortly after upstream's own GitHub builds (which land around 23:00, 08:00 and 15:00 UTC), or manually via **Actions → Sync Hagezi DoH lists → Run workflow**. It:
 
 1. downloads the upstream lists (file paths match upstream),
 2. resolves `dnsbunker.org`'s IPv4 address over DoH (so the result doesn't depend on the runner's own DNS, which these lists may filter),
 3. appends `dnsbunker.org` to the domain lists and its resolved IP to the IP lists, each in that list's format, only if it is missing,
-4. for the domain lists, replaces the header with this repository's details and a `Source:` line crediting HaGeZi (the IP lists ship without a header upstream, so they only get a one-line local-append comment),
+4. for the domain lists, replaces the header with this repository's details, a `Source:` line crediting HaGeZi, and an `Expires: 8 hours` hint matching this mirror's sync cadence (the IP lists ship without a header upstream, so they only get a one-line local-append comment),
 5. commits only when list content changed and updates the entry counts above.
 
 | Format | File(s) | Appended as |
@@ -78,7 +78,7 @@ A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](sc
 | Plain IP | `ips/doh.txt` | the resolved IP, e.g. `185.250.250.61` |
 | Adblock IP | `adblock/doh-ips.txt` | the resolved IP, e.g. `\|\|185.250.250.61^` |
 
-The `Last modified` header (domain lists only) shows this repository's date, followed by the upstream date in parentheses. Only the IPv4 address is appended, matching upstream's IPv4-only IP lists.
+The `Last modified` header (domain lists only) shows this sync's UTC time. The `Expires` header is set to `8 hours`, matching the sync schedule, so tools that honor it refetch in step with when new content can appear. Only the IPv4 address is appended, matching upstream's IPv4-only IP lists.
 
 ## Customize
 
@@ -88,7 +88,7 @@ Run the sync locally:
 bash scripts/sync.sh
 ```
 
-To change the appended domain, the DoH resolver used for the IP lookup, or the mirrored lists, edit `DOMAIN`, `DOH_RESOLVER` and `FILES` at the top of [`scripts/sync.sh`](scripts/sync.sh).
+To change the appended domain, the DoH resolver used for the IP lookup, the `Expires` hint, or the mirrored lists, edit `DOMAIN`, `DOH_RESOLVER`, `EXPIRES` and `FILES` at the top of [`scripts/sync.sh`](scripts/sync.sh). If you change `EXPIRES`, update the cron schedule in [`.github/workflows/sync-hagezi.yml`](.github/workflows/sync-hagezi.yml) to match.
 
 <a name="disclaimer"></a>
 ## License and disclaimer

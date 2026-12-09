@@ -2,8 +2,11 @@ name: Sync Hagezi DoH lists
 
 on:
   schedule:
-    # Daily; upstream lists advertise Expires: 8 hours.
-    - cron: "17 6 * * *"
+    # Upstream (GitHub) publishes ~3x/day, clustered around 08:00, 15:00 and
+    # 23:00 UTC (within ~30 min past the hour). Run ~30-50 min after each cluster
+    # so the new build is committed and available on raw.githubusercontent.com.
+    # Matches the lists' "Expires: 8 hours" hint.
+    - cron: "0 0,9,16 * * *"
   workflow_dispatch:
 
 concurrency:
