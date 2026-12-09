@@ -17,7 +17,7 @@ That domain runs its own DoH resolver (`https://dnsbunker.org/dns-query`), so wi
 > Don't use lists hosted on `dnsbunker.org` together with these lists. This list blocks that host, so those lists stop updating. Use the URLs from this repository instead.
 
 <a name="lists"></a>
-## :outbox_tray: DoH/VPN/Tor/Proxy Bypass, stop people from sneaking around your DNS!
+## :outbox_tray: DoH/VPN/Tor/Proxy Bypass incl. dnsbunker.org, stop people from sneaking around your DNS!
 
 Blocks common ways to bypass your DNS setup. Entry counts include `dnsbunker.org` and are refreshed on every sync.
 
@@ -30,37 +30,39 @@ Blocks common ways to bypass your DNS setup. Entry counts include `dnsbunker.org
 
 | Entries | Adblock | DNSMasq | Wildcard<br>Asterisk | Wildcard<br>Domains | RPZ |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 15794 | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/adblock/doh-vpn-proxy-bypass.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/dnsmasq/doh-vpn-proxy-bypass.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/wildcard/doh-vpn-proxy-bypass.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/wildcard/doh-vpn-proxy-bypass-onlydomains.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/rpz/doh-vpn-proxy-bypass.txt) |
+| 15794 | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/adblock/doh-vpn-proxy-bypass.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/adblock/doh-vpn-proxy-bypass.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/dnsmasq/doh-vpn-proxy-bypass.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/dnsmasq/doh-vpn-proxy-bypass.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/wildcard/doh-vpn-proxy-bypass.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/wildcard/doh-vpn-proxy-bypass.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/rpz/doh-vpn-proxy-bypass.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/rpz/doh-vpn-proxy-bypass.txt) |
 
 #### :outbox_tray: Encrypted DNS servers only
 
 | Entries | Adblock | DNSMasq | Wildcard<br>Asterisk | Wildcard<br>Domains | RPZ |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 3591 | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/adblock/doh.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/dnsmasq/doh.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/wildcard/doh.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/wildcard/doh-onlydomains.txt) | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/rpz/doh.txt) |
+| 3591 | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/adblock/doh.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/adblock/doh.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/dnsmasq/doh.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/dnsmasq/doh.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/wildcard/doh.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/wildcard/doh.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/wildcard/doh-onlydomains.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/wildcard/doh-onlydomains.txt) | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/rpz/doh.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/rpz/doh.txt) |
 
 A smaller **Top 1M** variant (only domains on various Top 1M lists) is available in Adblock format:
 
 | Entries | Adblock |
 |:---:|:---:|
-| 305 | [Link](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/adblock/doh.top.txt) |
+| 305 | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/adblock/doh.top.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/adblock/doh.top.txt) |
 
 #### :outbox_tray: Encrypted DNS server IPs
 
-The IPv4 addresses of the encrypted DNS servers, with `dnsbunker.org`'s IP resolved and appended on every sync. There's a [plain IP format](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/ips/doh.txt) for firewalls, and an [AdGuard Home format](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@latest/adblock/doh-ips.txt).
+The IPv4 addresses of the encrypted DNS servers, with `dnsbunker.org`'s IP resolved and appended on every sync.
+
+| Format | Link |
+|:---|:---:|
+| Plain IP, for firewalls | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/ips/doh.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/ips/doh.txt) |
+| AdGuard Home | [Link (jsDelivr)](https://cdn.jsdelivr.net/gh/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist@main/adblock/doh-ips.txt)<br>[Link (GitHub Raw)](https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/adblock/doh-ips.txt) |
 
 > [!TIP]
 > If you use the IP list in AdGuard Home, it'll block any domain that resolves to a blocked IP. To stop domains from slipping through via IPv6, turn off IPv6 resolution in AdGuard Home:
 > `Settings > DNS settings > DNS server configuration > Disable resolving of IPv6 addresses`
 
-Links use jsDelivr. To fetch from GitHub directly, replace the prefix with:
-
-```text
-https://raw.githubusercontent.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/main/
-```
+> [!WARNING]
+> jsDelivr caches branch files for up to 12 hours. A **Link (jsDelivr)** can therefore lag behind this repository, which itself syncs every 8 hours, by up to 12 hours. For the most recent version, use **Link (GitHub Raw)**.
 
 ## How it works
 
-A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](scripts/sync.sh) three times a day at 00:07, 09:07 and 16:07 UTC, shortly after upstream's own GitHub builds (which land around 23:00, 08:00 and 15:00 UTC). The off-hour `:07` offset avoids the top-of-hour spike when GitHub's scheduler is busiest. You can also run it manually via **Actions → Sync Hagezi DoH lists → Run workflow**. It:
+A [GitHub Action](.github/workflows/sync-hagezi.yml) runs [`scripts/sync.sh`](scripts/sync.sh) three times a day at 00:07, 09:07 and 16:07 UTC, shortly after upstream's own GitHub builds (which land around 23:00, 08:00 and 15:00 UTC). It:
 
 1. downloads the upstream lists (file paths match upstream),
 2. resolves `dnsbunker.org`'s IPv4 address over DoH (so the result doesn't depend on the runner's own DNS, which these lists may filter),
