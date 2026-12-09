@@ -17,7 +17,7 @@ That domain runs its own DoH resolver (`https://dnsbunker.org/dns-query`), so wi
 > Don't use lists hosted on `dnsbunker.org` together with these lists. This list blocks that host, so those lists stop updating. Use the URLs from this repository instead.
 
 <a name="lists"></a>
-## :outbox_tray: DoH/VPN/Tor/Proxy Bypass incl. dnsbunker.org, stop people from sneaking around your DNS!
+## :outbox_tray: DoH/VPN/Tor/Proxy Bypass [incl. dnsbunker.org], stop people from sneaking around your DNS!
 
 Blocks common ways to bypass your DNS setup. Entry counts include `dnsbunker.org` and are refreshed on every sync.
 
