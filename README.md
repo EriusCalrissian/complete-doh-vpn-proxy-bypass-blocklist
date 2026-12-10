@@ -57,8 +57,8 @@ The IPv4 addresses of the encrypted DNS servers, with `dnsbunker.org`'s IP resol
 > If you use the IP list in AdGuard Home, it'll block any domain that resolves to a blocked IP. To stop domains from slipping through via IPv6, turn off IPv6 resolution in AdGuard Home:
 > `Settings > DNS settings > DNS server configuration > Disable resolving of IPv6 addresses`
 
-> [!WARNING]
-> jsDelivr caches branch files for up to 12 hours. A **Link (jsDelivr)** can therefore lag behind this repository, which itself syncs every 8 hours, by up to 12 hours. For the most recent version, use **Link (GitHub Raw)**.
+> [!TIP]
+> **Link (jsDelivr)** is recommended for normal use. Its globally distributed CDN provides fast, reliable downloads, and this repository purges changed list files from the jsDelivr cache after every sync. Use **Link (GitHub Raw)** as a fallback if jsDelivr is unavailable.
 
 ## How it works
 

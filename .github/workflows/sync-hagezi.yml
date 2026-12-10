@@ -33,6 +33,7 @@ jobs:
         run: bash scripts/sync.sh
 
       - name: Commit if changed
+        id: commit
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "chore: sync hagezi lists + dnsbunker.org"
@@ -41,3 +42,41 @@ jobs:
           commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com
           commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
           file_pattern: README.md adblock/* dnsmasq/* wildcard/* rpz/* ips/*
+
+      - name: Determine changed URLs to purge
+        if: steps.commit.outputs.changes_detected == 'true'
+        id: purge_urls
+        shell: bash
+        run: |
+          base="https://cdn.jsdelivr.net/gh/${{ github.repository }}@${{ github.event.repository.default_branch }}"
+
+          mapfile -t files < <(
+            git diff --name-only HEAD^ HEAD -- \
+              adblock dnsmasq wildcard rpz ips \
+            | grep -E '\.(txt|pac|json)$' || true
+          )
+
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "urls=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          {
+            printf 'urls='
+            printf '%s\n' "${files[@]}" \
+              | sed "s#^#${base}/#" \
+              | paste -sd, -
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Wait before CDN purge
+        if: steps.purge_urls.outputs.urls != ''
+        shell: bash
+        run: sleep 240
+
+      - name: Purge jsDelivr cache
+        if: steps.purge_urls.outputs.urls != ''
+        uses: hagezi/purge-jsdelivr-cache@v1.1.1
+        continue-on-error: true
+        with:
+          url: ${{ steps.purge_urls.outputs.urls }}
+          attempts: 5
