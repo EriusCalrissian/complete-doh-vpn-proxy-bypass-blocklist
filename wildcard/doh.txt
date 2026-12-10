@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 09 Dec 2026 08:49 UTC (08 Dec 2026 23:14 UTC)
-# Version: 2026.1208.2314.13
+# Last modified: 10 Dec 2026 06:14 UTC
+# Version: 2026.1209.1113.27
 # Syntax: Domains Wildcard (without subdomains)
-# Number of entries: 3591
+# Number of entries: 3590
 #
 *.ss.0001.xyz
 *.ns.00dani.me
@@ -3162,7 +3162,6 @@
 *.applied-privacy.net
 *.arashi.solutions
 *.arcticstorm.ru
-*.aridia.ru
 *.askordom.ru
 *.atris.cyou
 *.atsilva.link

@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796771640 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796814780 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 09 Dec 2026 08:49 UTC (08 Dec 2026 23:14 UTC)
-; Version: 2026.1208.2314.13
+; Last modified: 10 Dec 2026 06:14 UTC
+; Version: 2026.1209.1113.27
 ; Syntax: RPZ
-; Number of entries: 7182
+; Number of entries: 7180
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -5928,8 +5928,6 @@ ad.anym0re.ru CNAME .
 *.ad.anym0re.ru CNAME .
 arcticstorm.ru CNAME .
 *.arcticstorm.ru CNAME .
-aridia.ru CNAME .
-*.aridia.ru CNAME .
 askordom.ru CNAME .
 *.askordom.ru CNAME .
 dns.dns.asovarenko.ru CNAME .
