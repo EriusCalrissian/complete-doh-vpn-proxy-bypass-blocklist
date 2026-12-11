@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796814780 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796944380 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 10 Dec 2026 06:14 UTC
-; Version: 2026.1209.1113.27
+; Last modified: 11 Dec 2026 02:32 UTC
+; Version: 2026.1210.2313.48
 ; Syntax: RPZ
-; Number of entries: 7180
+; Number of entries: 7190
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -406,6 +406,8 @@ connect-with.click CNAME .
 *.connect-with.click CNAME .
 dns.dns-vanhuynh.click CNAME .
 *.dns.dns-vanhuynh.click CNAME .
+farewellkou.click CNAME .
+*.farewellkou.click CNAME .
 agh.feblab.click CNAME .
 *.agh.feblab.click CNAME .
 dns2.iranet.click CNAME .
@@ -4594,6 +4596,8 @@ dns.daemon.za.net CNAME .
 *.dns.daemon.za.net CNAME .
 dns.b33.network CNAME .
 *.dns.b33.network CNAME .
+dns.edgy.network CNAME .
+*.dns.edgy.network CNAME .
 adblock.mydns.network CNAME .
 *.adblock.mydns.network CNAME .
 family.mydns.network CNAME .
@@ -4932,6 +4936,8 @@ dirrectumrx.duckdns.org CNAME .
 *.dirrectumrx.duckdns.org CNAME .
 djen250.duckdns.org CNAME .
 *.djen250.duckdns.org CNAME .
+dns9999.duckdns.org CNAME .
+*.dns9999.duckdns.org CNAME .
 dorkanddoodle.duckdns.org CNAME .
 *.dorkanddoodle.duckdns.org CNAME .
 e5v4.duckdns.org CNAME .
@@ -6568,6 +6574,8 @@ adguard.doranpierst.com.tr CNAME .
 *.adguard.doranpierst.com.tr CNAME .
 dns.polatarasan.com.tr CNAME .
 *.dns.polatarasan.com.tr CNAME .
+dns.sktr.com.tr CNAME .
+*.dns.sktr.com.tr CNAME .
 dns-one.lins.co.tt CNAME .
 *.dns-one.lins.co.tt CNAME .
 dns-three.lins.co.tt CNAME .
@@ -7092,6 +7100,8 @@ dns.kerekes.xyz CNAME .
 *.dns.kerekes.xyz CNAME .
 adguard.kitakitsune.xyz CNAME .
 *.adguard.kitakitsune.xyz CNAME .
+ko-18948-tr.xyz CNAME .
+*.ko-18948-tr.xyz CNAME .
 kx-97795-tr.xyz CNAME .
 *.kx-97795-tr.xyz CNAME .
 adguard.landropunk.xyz CNAME .

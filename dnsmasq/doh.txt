@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 10 Dec 2026 06:14 UTC
-# Version: 2026.1209.1113.27
+# Last modified: 11 Dec 2026 02:32 UTC
+# Version: 2026.1210.2313.48
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3590
+# Number of entries: 3595
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -612,6 +612,7 @@ local=/dns.redhosting.com.ar/
 local=/host94.rheingold.com.ua/
 local=/dns.rkjha.com.np/
 local=/cloud.securifi.com.my/
+local=/dns.sktr.com.tr/
 local=/dns.snaketech.com.br/
 local=/adg.spacework.com.mx/
 local=/doh.viatech.com.tw/
@@ -1035,6 +1036,7 @@ local=/dabeeyow.duckdns.org/
 local=/derekcastle.duckdns.org/
 local=/dirrectumrx.duckdns.org/
 local=/djen250.duckdns.org/
+local=/dns9999.duckdns.org/
 local=/dorkanddoodle.duckdns.org/
 local=/e5v4.duckdns.org/
 local=/eccotestt.duckdns.org/
@@ -1149,6 +1151,7 @@ local=/dns.eddi.net/
 local=/doh.eddi.net/
 local=/dns.edgeburnmedia.com/
 local=/dns.edgeworkssystems.ca/
+local=/dns.edgy.network/
 local=/doh.edifiels.ru/
 local=/dns.edison42.dev/
 local=/agh.amber.edu.vn/
@@ -3284,6 +3287,7 @@ local=/f4f.es/
 local=/fanscloud.net/
 local=/faradns.net/
 local=/faradns2.net/
+local=/farewellkou.click/
 local=/fee4alpha.win/
 local=/fezgate.ovh/
 local=/fr37c1.ovh/
@@ -3359,6 +3363,7 @@ local=/kihn.org/
 local=/kilabit.info/
 local=/kjmserwis.pl/
 local=/knight1.de/
+local=/ko-18948-tr.xyz/
 local=/kokesh.se/
 local=/kombaina.com/
 local=/komo4ek.ru/
