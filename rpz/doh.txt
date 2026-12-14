@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797062220 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797189300 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 13 Dec 2026 01:07 UTC
-; Version: 2026.1212.0757.28
+; Last modified: 14 Dec 2026 00:47 UTC
+; Version: 2026.1213.1915.42
 ; Syntax: RPZ
-; Number of entries: 7188
+; Number of entries: 7192
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -1990,6 +1990,8 @@ register.zedzander.com CNAME .
 *.register.zedzander.com CNAME .
 oraclejp01.zerotorez.com CNAME .
 *.oraclejp01.zerotorez.com CNAME .
+dns.zfysora.com CNAME .
+*.dns.zfysora.com CNAME .
 httpdns.zhihu.com CNAME .
 *.httpdns.zhihu.com CNAME .
 res.zijji.com CNAME .
@@ -3080,6 +3082,8 @@ dns.jsd.web.id CNAME .
 *.dns.jsd.web.id CNAME .
 panser.web.id CNAME .
 *.panser.web.id CNAME .
+dns.reytech.web.id CNAME .
+*.dns.reytech.web.id CNAME .
 doh.this.web.id CNAME .
 *.doh.this.web.id CNAME .
 ag.hostme.co.il CNAME .
@@ -5250,8 +5254,6 @@ dart.kpsn.org CNAME .
 *.dart.kpsn.org CNAME .
 pips.kpsn.org CNAME .
 *.pips.kpsn.org CNAME .
-doh.libredns.org CNAME .
-*.doh.libredns.org CNAME .
 doh.dns1.lonet.org CNAME .
 *.doh.dns1.lonet.org CNAME .
 doh.phdns1.lonet.org CNAME .
@@ -6454,6 +6456,8 @@ changesmart2024.top CNAME .
 *.changesmart2024.top CNAME .
 dns.chromeina.top CNAME .
 *.dns.chromeina.top CNAME .
+dns.dget.top CNAME .
+*.dns.dget.top CNAME .
 dnssilo.top CNAME .
 *.dnssilo.top CNAME .
 dns.doserver.top CNAME .
