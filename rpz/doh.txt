@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797189300 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797248460 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 14 Dec 2026 00:47 UTC
-; Version: 2026.1213.1915.42
+; Last modified: 15 Dec 2026 06:32 UTC
+; Version: 2026.1214.1141.58
 ; Syntax: RPZ
-; Number of entries: 7192
+; Number of entries: 7188
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -4332,10 +4332,6 @@ ro-buc-w-f-1.nashkan.net CNAME .
 *.ro-buc-w-f-1.nashkan.net CNAME .
 ro-buc-w-p-1.nashkan.net CNAME .
 *.ro-buc-w-p-1.nashkan.net CNAME .
-sg-w-f-1.nashkan.net CNAME .
-*.sg-w-f-1.nashkan.net CNAME .
-sg-w-p-1.nashkan.net CNAME .
-*.sg-w-p-1.nashkan.net CNAME .
 tr-ist-w-p-2.nashkan.net CNAME .
 *.tr-ist-w-p-2.nashkan.net CNAME .
 us-ash-w-f-1.nashkan.net CNAME .

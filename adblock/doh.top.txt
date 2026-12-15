@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 14 Dec 2026 00:47 UTC
-! Version: 2026.1213.0755.48
+! Last modified: 15 Dec 2026 06:32 UTC
+! Version: 2026.1214.1142.04
 ! Syntax: AdBlock
-! Number of entries: 308
+! Number of entries: 309
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -94,7 +94,6 @@
 ||dns.aa.net.uk^
 ||ns.net.kg^
 ||httpdns.n.netease.com^
-||httpdns-sdk.n.netease.com^
 ||dns.nextdns.io^
 ||steering.nextdns.io^
 ||odvr.nic.cz^
@@ -259,6 +258,7 @@
 ||mabuktogel.marketing^
 ||mabuktogel.properties^
 ||mabuktogel.solutions^
+||malanser.ru^
 ||masters-of-cloud.de^
 ||maxfong.cc^
 ||meganerd.nl^
@@ -313,6 +313,7 @@
 ||xbox-dns.ru^
 ||xenergy.cc^
 ||xholgm.top^
+||xie.ke^
 ||xn--durhre-yxa.de^
 ||your-dns.run^
 ||yovbak.com^
