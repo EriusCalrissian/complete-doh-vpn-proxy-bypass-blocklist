@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 16 Dec 2026 04:16 UTC
-# Version: 2026.1216.0314.36
+# Last modified: 16 Dec 2026 19:24 UTC
+# Version: 2026.1216.1516.07
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3578
+# Number of entries: 3567
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -2074,25 +2074,14 @@ local=/dns.narl.app/
 local=/dns.nas-server.ru/
 local=/adguard.nasaud.info/
 local=/au-syd-w-f-1.nashkan.net/
-local=/de-fra-w-f-1.nashkan.net/
-local=/de-fra-w-f-2.nashkan.net/
-local=/de-fra-w-f-3.nashkan.net/
-local=/de-fra-w-p-1.nashkan.net/
 local=/de-fsn-w-p-1.nashkan.net/
 local=/fi-hel-w-f-2.nashkan.net/
 local=/fi-hel-w-p-1.nashkan.net/
-local=/gb-lon-w-f-1.nashkan.net/
-local=/gb-lon-w-p-1.nashkan.net/
-local=/gb-lon-w-p-2.nashkan.net/
 local=/jp-tyo-w-p-1.nashkan.net/
 local=/kz-pav-w-p-1.nashkan.net/
 local=/pl-waw-w-p-2.nashkan.net/
-local=/ro-buc-w-f-1.nashkan.net/
-local=/ro-buc-w-p-1.nashkan.net/
 local=/tr-ist-w-p-2.nashkan.net/
 local=/us-ash-w-f-1.nashkan.net/
-local=/us-chi-w-f-1.nashkan.net/
-local=/us-chi-w-p-1.nashkan.net/
 local=/us-dal-w-p-1.nashkan.net/
 local=/us-hil-w-f-1.nashkan.net/
 local=/us-hil-w-p-1.nashkan.net/
