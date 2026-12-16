@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797248460 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797390840 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 15 Dec 2026 06:32 UTC
-; Version: 2026.1214.1141.58
+; Last modified: 16 Dec 2026 04:16 UTC
+; Version: 2026.1216.0314.36
 ; Syntax: RPZ
-; Number of entries: 7188
+; Number of entries: 7156
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -992,8 +992,6 @@ ns2.recursive.dnsbycomodo.com CNAME .
 *.ns2.recursive.dnsbycomodo.com CNAME .
 2.dnscrypt-cert.shield-2.dnsbycomodo.com CNAME .
 *.2.dnscrypt-cert.shield-2.dnsbycomodo.com CNAME .
-dnsenc.com CNAME .
-*.dnsenc.com CNAME .
 doh-lb-atl.dnsflex.com CNAME .
 *.doh-lb-atl.dnsflex.com CNAME .
 doh-lb-br.dnsflex.com CNAME .
@@ -2506,8 +2504,6 @@ beacon.dog CNAME .
 *.beacon.dog CNAME .
 dns.tesem.dog CNAME .
 *.dns.tesem.dog CNAME .
-ns.solutics.ec CNAME .
-*.ns.solutics.ec CNAME .
 imaal.byu.edu CNAME .
 *.imaal.byu.edu CNAME .
 cluster-0.gac.edu CNAME .
@@ -2552,6 +2548,10 @@ adguard.titov.es CNAME .
 *.adguard.titov.es CNAME .
 dns.arsys.varag.es CNAME .
 *.dns.arsys.varag.es CNAME .
+dns.xdp.es CNAME .
+*.dns.xdp.es CNAME .
+lite.xdp.es CNAME .
+*.lite.xdp.es CNAME .
 1.11i.eu CNAME .
 *.1.11i.eu CNAME .
 2.11i.eu CNAME .
@@ -2826,16 +2826,12 @@ pates.services.sfr.fr.casepp.sfr.fr CNAME .
 *.pates.services.sfr.fr.casepp.sfr.fr CNAME .
 dns.spirio.fr CNAME .
 *.dns.spirio.fr CNAME .
-dns2.srv-home.fr CNAME .
-*.dns2.srv-home.fr CNAME .
 adguard.streamlas.fr CNAME .
 *.adguard.streamlas.fr CNAME .
 dns.teaminfo.fr CNAME .
 *.dns.teaminfo.fr CNAME .
 adguard.tiags.fr CNAME .
 *.adguard.tiags.fr CNAME .
-adguard.timoz.fr CNAME .
-*.adguard.timoz.fr CNAME .
 ad.visbran.fr CNAME .
 *.ad.visbran.fr CNAME .
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr CNAME .
@@ -2978,8 +2974,6 @@ dns.gi.co.id CNAME .
 *.dns.gi.co.id CNAME .
 dns.skuy.co.id CNAME .
 *.dns.skuy.co.id CNAME .
-dns.spil.co.id CNAME .
-*.dns.spil.co.id CNAME .
 doh.tsmu.co.id CNAME .
 *.doh.tsmu.co.id CNAME .
 block.coconut.id CNAME .
@@ -4280,16 +4274,8 @@ doh.mullvad.net CNAME .
 *.doh.mullvad.net CNAME .
 doh-ca.naftalie.net CNAME .
 *.doh-ca.naftalie.net CNAME .
-ae-fuj-w-p-1.nashkan.net CNAME .
-*.ae-fuj-w-p-1.nashkan.net CNAME .
-ae-fuj-w-p-2.nashkan.net CNAME .
-*.ae-fuj-w-p-2.nashkan.net CNAME .
-ae-fuj-w-p-3.nashkan.net CNAME .
-*.ae-fuj-w-p-3.nashkan.net CNAME .
 au-syd-w-f-1.nashkan.net CNAME .
 *.au-syd-w-f-1.nashkan.net CNAME .
-au-syd-w-p-1.nashkan.net CNAME .
-*.au-syd-w-p-1.nashkan.net CNAME .
 de-fra-w-f-1.nashkan.net CNAME .
 *.de-fra-w-f-1.nashkan.net CNAME .
 de-fra-w-f-2.nashkan.net CNAME .
@@ -4304,12 +4290,6 @@ fi-hel-w-f-2.nashkan.net CNAME .
 *.fi-hel-w-f-2.nashkan.net CNAME .
 fi-hel-w-p-1.nashkan.net CNAME .
 *.fi-hel-w-p-1.nashkan.net CNAME .
-gb-cov-w-f-1.nashkan.net CNAME .
-*.gb-cov-w-f-1.nashkan.net CNAME .
-gb-cov-w-f-2.nashkan.net CNAME .
-*.gb-cov-w-f-2.nashkan.net CNAME .
-gb-cov-w-p-1.nashkan.net CNAME .
-*.gb-cov-w-p-1.nashkan.net CNAME .
 gb-lon-w-f-1.nashkan.net CNAME .
 *.gb-lon-w-f-1.nashkan.net CNAME .
 gb-lon-w-p-1.nashkan.net CNAME .
@@ -4320,12 +4300,6 @@ jp-tyo-w-p-1.nashkan.net CNAME .
 *.jp-tyo-w-p-1.nashkan.net CNAME .
 kz-pav-w-p-1.nashkan.net CNAME .
 *.kz-pav-w-p-1.nashkan.net CNAME .
-nl-ams-w-p-1.nashkan.net CNAME .
-*.nl-ams-w-p-1.nashkan.net CNAME .
-nl-dro-w-f-1.nashkan.net CNAME .
-*.nl-dro-w-f-1.nashkan.net CNAME .
-nl-dro-w-p-1.nashkan.net CNAME .
-*.nl-dro-w-p-1.nashkan.net CNAME .
 pl-waw-w-p-2.nashkan.net CNAME .
 *.pl-waw-w-p-2.nashkan.net CNAME .
 ro-buc-w-f-1.nashkan.net CNAME .
@@ -4346,16 +4320,6 @@ us-hil-w-f-1.nashkan.net CNAME .
 *.us-hil-w-f-1.nashkan.net CNAME .
 us-hil-w-p-1.nashkan.net CNAME .
 *.us-hil-w-p-1.nashkan.net CNAME .
-us-jac-w-f-1.nashkan.net CNAME .
-*.us-jac-w-f-1.nashkan.net CNAME .
-us-jac-w-p-1.nashkan.net CNAME .
-*.us-jac-w-p-1.nashkan.net CNAME .
-us-kan-w-f-1.nashkan.net CNAME .
-*.us-kan-w-f-1.nashkan.net CNAME .
-us-kan-w-p-1.nashkan.net CNAME .
-*.us-kan-w-p-1.nashkan.net CNAME .
-us-lax-w-f-1.nashkan.net CNAME .
-*.us-lax-w-f-1.nashkan.net CNAME .
 us-nyc-w-f-1.nashkan.net CNAME .
 *.us-nyc-w-f-1.nashkan.net CNAME .
 us-nyc-w-p-1.nashkan.net CNAME .
@@ -4626,8 +4590,6 @@ adguard.boykevanvugt.nl CNAME .
 *.adguard.boykevanvugt.nl CNAME .
 adguard2.boykevanvugt.nl CNAME .
 *.adguard2.boykevanvugt.nl CNAME .
-dns.dlinders.nl CNAME .
-*.dns.dlinders.nl CNAME .
 dstruis.nl CNAME .
 *.dstruis.nl CNAME .
 adguard.fam-rodenburg.nl CNAME .
@@ -5828,12 +5790,18 @@ aitkcrev.minhduc.pw CNAME .
 *.aitkcrev.minhduc.pw CNAME .
 ttag.dns.nomu.pw CNAME .
 *.ttag.dns.nomu.pw CNAME .
+hungary.privacy-dns.pw CNAME .
+*.hungary.privacy-dns.pw CNAME .
+india.privacy-dns.pw CNAME .
+*.india.privacy-dns.pw CNAME .
 las-vegas.privacy-dns.pw CNAME .
 *.las-vegas.privacy-dns.pw CNAME .
 luxembourg.privacy-dns.pw CNAME .
 *.luxembourg.privacy-dns.pw CNAME .
 romania.privacy-dns.pw CNAME .
 *.romania.privacy-dns.pw CNAME .
+sweden.privacy-dns.pw CNAME .
+*.sweden.privacy-dns.pw CNAME .
 switzerland.privacy-dns.pw CNAME .
 *.switzerland.privacy-dns.pw CNAME .
 united-arab-emirates.privacy-dns.pw CNAME .

@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 15 Dec 2026 06:32 UTC
-! Version: 2026.1214.1141.58
+! Last modified: 16 Dec 2026 04:16 UTC
+! Version: 2026.1216.0314.36
 ! Syntax: AdBlock
-! Number of entries: 3594
+! Number of entries: 3578
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -561,7 +561,6 @@
 ||dns.rawalker.co.nz^
 ||dns.safesurfer.co.nz^
 ||dns.skuy.co.id^
-||dns.spil.co.id^
 ||dns.srinivasrao.co.in^
 ||dns1.thylacine.co.nz^
 ||dns2.thylacine.co.nz^
@@ -799,7 +798,6 @@
 ||fdns2.dismail.de^
 ||adguard.diylab.in^
 ||f4ckdns.dl4mt.dev^
-||dns.dlinders.nl^
 ||home.dlinkddns.com^
 ||fargos2.dns.army^
 ||homec92.dns.army^
@@ -2076,11 +2074,7 @@
 ||dns.narl.app^
 ||dns.nas-server.ru^
 ||adguard.nasaud.info^
-||ae-fuj-w-p-1.nashkan.net^
-||ae-fuj-w-p-2.nashkan.net^
-||ae-fuj-w-p-3.nashkan.net^
 ||au-syd-w-f-1.nashkan.net^
-||au-syd-w-p-1.nashkan.net^
 ||de-fra-w-f-1.nashkan.net^
 ||de-fra-w-f-2.nashkan.net^
 ||de-fra-w-f-3.nashkan.net^
@@ -2088,17 +2082,11 @@
 ||de-fsn-w-p-1.nashkan.net^
 ||fi-hel-w-f-2.nashkan.net^
 ||fi-hel-w-p-1.nashkan.net^
-||gb-cov-w-f-1.nashkan.net^
-||gb-cov-w-f-2.nashkan.net^
-||gb-cov-w-p-1.nashkan.net^
 ||gb-lon-w-f-1.nashkan.net^
 ||gb-lon-w-p-1.nashkan.net^
 ||gb-lon-w-p-2.nashkan.net^
 ||jp-tyo-w-p-1.nashkan.net^
 ||kz-pav-w-p-1.nashkan.net^
-||nl-ams-w-p-1.nashkan.net^
-||nl-dro-w-f-1.nashkan.net^
-||nl-dro-w-p-1.nashkan.net^
 ||pl-waw-w-p-2.nashkan.net^
 ||ro-buc-w-f-1.nashkan.net^
 ||ro-buc-w-p-1.nashkan.net^
@@ -2109,11 +2097,6 @@
 ||us-dal-w-p-1.nashkan.net^
 ||us-hil-w-f-1.nashkan.net^
 ||us-hil-w-p-1.nashkan.net^
-||us-jac-w-f-1.nashkan.net^
-||us-jac-w-p-1.nashkan.net^
-||us-kan-w-f-1.nashkan.net^
-||us-kan-w-p-1.nashkan.net^
-||us-lax-w-f-1.nashkan.net^
 ||us-nyc-w-f-1.nashkan.net^
 ||us-nyc-w-p-1.nashkan.net^
 ||us-saj-w-f-1.nashkan.net^
@@ -2392,9 +2375,12 @@
 ||office.pramanik.org^
 ||dns2.prima-solusindo.com^
 ||agh.printk.info^
+||hungary.privacy-dns.pw^
+||india.privacy-dns.pw^
 ||las-vegas.privacy-dns.pw^
 ||luxembourg.privacy-dns.pw^
 ||romania.privacy-dns.pw^
+||sweden.privacy-dns.pw^
 ||switzerland.privacy-dns.pw^
 ||united-arab-emirates.privacy-dns.pw^
 ||dns.privado.ovh^
@@ -2661,7 +2647,6 @@
 ||myprivityddns.softether.net^
 ||myprivityvpn.softether.net^
 ||dns.sogemoge.art^
-||ns.solutics.ec^
 ||ns.solutionsbest.de^
 ||388024.vm.spacecore.network^
 ||adguard.spaceindex.net^
@@ -2674,7 +2659,6 @@
 ||hades001.spv.gg^
 ||s1.srch.top^
 ||adguard.sre.ovh^
-||dns2.srv-home.fr^
 ||resolve.srv-pro.de^
 ||resolve02.srv-pro.de^
 ||resolve2.srv-pro.de^
@@ -2811,7 +2795,6 @@
 ||ad.timefine.org^
 ||adb.timnichollsphotography.com^
 ||dns1.timothy-dev.com^
-||adguard.timoz.fr^
 ||dns.tipsy.coffee^
 ||adguard.titov.es^
 ||dns.titov.cz^
@@ -3007,6 +2990,8 @@
 ||dns.xcapenet.ru^
 ||doh.xcom.pro^
 ||dns.xdefense.in^
+||dns.xdp.es^
+||lite.xdp.es^
 ||vsrv15195.customer.xenway.de^
 ||doh2.gslb2.xfinity.com^
 ||doh.xfinity.com^
@@ -3240,7 +3225,6 @@
 ||dns4me.net^
 ||dns8.org^
 ||dnsdoh.art^
-||dnsenc.com^
 ||dnsforfamily.com^
 ||dnsforge.de^
 ||dnsguard.pub^
