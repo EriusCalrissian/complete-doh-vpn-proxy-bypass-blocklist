@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797462900 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797477180 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 17 Dec 2026 05:41 UTC
-; Version: 2026.1216.2315.12
+; Last modified: 17 Dec 2026 15:46 UTC
+; Version: 2026.1217.0313.31
 ; Syntax: RPZ
-; Number of entries: 7132
+; Number of entries: 7128
 ;
 extra.mask.ad CNAME .
 *.extra.mask.ad CNAME .
@@ -4284,8 +4284,6 @@ fi-hel-w-f-2.nashkan.net CNAME .
 *.fi-hel-w-f-2.nashkan.net CNAME .
 fi-hel-w-p-1.nashkan.net CNAME .
 *.fi-hel-w-p-1.nashkan.net CNAME .
-jp-tyo-w-p-1.nashkan.net CNAME .
-*.jp-tyo-w-p-1.nashkan.net CNAME .
 kz-pav-w-p-1.nashkan.net CNAME .
 *.kz-pav-w-p-1.nashkan.net CNAME .
 pl-waw-w-p-2.nashkan.net CNAME .
@@ -4990,8 +4988,6 @@ rexdns.duckdns.org CNAME .
 *.rexdns.duckdns.org CNAME .
 rsanchez88.duckdns.org CNAME .
 *.rsanchez88.duckdns.org CNAME .
-russia5992.duckdns.org CNAME .
-*.russia5992.duckdns.org CNAME .
 sabeendns.duckdns.org CNAME .
 *.sabeendns.duckdns.org CNAME .
 salvadoserver.duckdns.org CNAME .
