@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 16 Dec 2026 19:24 UTC
-! Version: 2026.1216.1516.07
+! Last modified: 17 Dec 2026 05:41 UTC
+! Version: 2026.1216.2315.12
 ! Syntax: AdBlock
-! Number of entries: 3567
+! Number of entries: 3566
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -1958,6 +1958,7 @@
 ||rwkdwpwsyv48.mikopono.nl^
 ||dns.millernetwork.uk^
 ||color.mine.bz^
+||nl-nod2.mineweb.cc^
 ||aitkcrev.minhduc.pw^
 ||guard.miracloud.fr^
 ||prg.miskos.eu^
@@ -2086,8 +2087,6 @@
 ||us-dal-w-p-1.nashkan.net^
 ||us-hil-w-f-1.nashkan.net^
 ||us-hil-w-p-1.nashkan.net^
-||us-nyc-w-f-1.nashkan.net^
-||us-nyc-w-p-1.nashkan.net^
 ||us-saj-w-f-1.nashkan.net^
 ||us-saj-w-p-1.nashkan.net^
 ||dns.naskell.ru^
