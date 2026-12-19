@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 18 Dec 2026 05:08 UTC
-# Version: 2026.1217.1916.33
+# Last modified: 19 Dec 2026 14:57 UTC
+# Version: 2026.1219.0316.21
 # Syntax: Domains (without subdomains)
-# Number of entries: 3563
+# Number of entries: 3562
 #
 ss.0001.xyz
 ns.00dani.me
@@ -1149,7 +1149,6 @@ dns.eddi.net
 doh.eddi.net
 dns.edgeburnmedia.com
 dns.edgeworkssystems.ca
-dns.edgy.network
 doh.edifiels.ru
 dns.edison42.dev
 agh.amber.edu.vn
