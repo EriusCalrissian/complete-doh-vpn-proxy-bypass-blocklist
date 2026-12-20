@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 20 Dec 2026 04:49 UTC
-! Version: 2026.1219.1915.04
+! Last modified: 20 Dec 2026 15:13 UTC
+! Version: 2026.1220.0759.37
 ! Syntax: AdBlock
-! Number of entries: 304
+! Number of entries: 305
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -37,6 +37,7 @@
 ||nvi-dns.bitdefender.net^
 ||ore-dns.bitdefender.net^
 ||tky-dns.bitdefender.net^
+||doh-ch.blahdns.com^
 ||doh-de.blahdns.com^
 ||doh-fi.blahdns.com^
 ||doh-jp.blahdns.com^
@@ -101,6 +102,7 @@
 ||doh.opendns.com^
 ||familyshield.opendns.com^
 ||resolver1.opendns.com^
+||resolver1-fs.opendns.com^
 ||resolver2.opendns.com^
 ||sandbox.opendns.com^
 ||httpdns.ocloud.oppomobile.com^
@@ -124,7 +126,6 @@
 ||dns.surfsharkdns.com^
 ||dns.switch.ch^
 ||ibksturm.synology.me^
-||dns.t-ipnet.de^
 ||homenet.telecomitalia.it^
 ||sdkconfig.tlivedns.com^
 ||dns.umbrella.com^
