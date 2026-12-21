@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 20 Dec 2026 19:58 UTC
-# Version: 2026.1220.1516.48
+# Last modified: 21 Dec 2026 05:23 UTC
+# Version: 2026.1220.1917.13
 # Syntax: Domains (without subdomains)
-# Number of entries: 3560
+# Number of entries: 3559
 #
 ss.0001.xyz
 ns.00dani.me
@@ -178,7 +178,6 @@ dns.adguard.com
 dns-family.adguard.com
 dns-unfiltered.adguard.com
 family.adguarddns.com
-unfiltered.adguarddns.com
 dns.adnull.com
 dns.adrianlam.com
 adguard.adrianofrongillo.ovh
