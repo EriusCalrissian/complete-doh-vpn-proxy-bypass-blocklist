@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 24 Dec 2026 05:55 UTC
-# Version: 2026.1223.1916.15
+# Last modified: 24 Dec 2026 16:25 UTC
+# Version: 2026.1224.1117.52
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3590
+# Number of entries: 3586
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -827,14 +827,12 @@ local=/ns2.recursive.dnsbycomodo.com/
 local=/2.dnscrypt-cert.shield-2.dnsbycomodo.com/
 local=/abe01.dnscry.pt/
 local=/abn01.dnscry.pt/
-local=/adl01.dnscry.pt/
 local=/akl01.dnscry.pt/
 local=/ams01.dnscry.pt/
 local=/ams02.dnscry.pt/
 local=/ams03.dnscry.pt/
 local=/aqx01.dnscry.pt/
 local=/atl01.dnscry.pt/
-local=/bei01.dnscry.pt/
 local=/blr01.dnscry.pt/
 local=/bne01.dnscry.pt/
 local=/bom02.dnscry.pt/
@@ -878,7 +876,6 @@ local=/isb01.dnscry.pt/
 local=/ist01.dnscry.pt/
 local=/jax01.dnscry.pt/
 local=/jhb01.dnscry.pt/
-local=/jkt01.dnscry.pt/
 local=/jnb01.dnscry.pt/
 local=/jnb02.dnscry.pt/
 local=/kiv01.dnscry.pt/
@@ -1428,7 +1425,6 @@ local=/dns.grqu.de/
 local=/vps.grussenmeyer.com/
 local=/dns.gsmseti.net/
 local=/dns.guard.io/
-local=/dns.guardmydns.com/
 local=/dns2.guidocioni.it/
 local=/homedns.gumeniuk.com/
 local=/dns.gupthabrothers.in/
@@ -2015,6 +2011,7 @@ local=/dns.muellerstech.de/
 local=/dns.mullvad.net/
 local=/doh.mullvad.net/
 local=/dns.multi30.pl/
+local=/blockerads.multimediaconcept.fr/
 local=/dns.murgi.de/
 local=/dns.musikantit.fi/
 local=/triton.musor-tko.ru/
@@ -3048,7 +3045,6 @@ local=/adguard.youler.com/
 local=/dns.youni.win/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
-local=/doh.yspv.ru/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
 local=/dns.yu.dev/

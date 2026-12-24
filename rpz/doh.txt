@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798053360 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798111020 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 24 Dec 2026 05:55 UTC
-; Version: 2026.1223.1916.15
+; Last modified: 24 Dec 2026 16:25 UTC
+; Version: 2026.1224.1117.52
 ; Syntax: RPZ
-; Number of entries: 7180
+; Number of entries: 7172
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -1168,8 +1168,6 @@ vps.grussenmeyer.com CNAME .
 *.vps.grussenmeyer.com CNAME .
 guanmengkai.com CNAME .
 *.guanmengkai.com CNAME .
-dns.guardmydns.com CNAME .
-*.dns.guardmydns.com CNAME .
 homedns.gumeniuk.com CNAME .
 *.homedns.gumeniuk.com CNAME .
 hkns.gzelvis.com CNAME .
@@ -2818,6 +2816,8 @@ dns.mestdag.fr CNAME .
 *.dns.mestdag.fr CNAME .
 guard.miracloud.fr CNAME .
 *.guard.miracloud.fr CNAME .
+blockerads.multimediaconcept.fr CNAME .
+*.blockerads.multimediaconcept.fr CNAME .
 pdns1.n00b.fr CNAME .
 *.pdns1.n00b.fr CNAME .
 doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr CNAME .
@@ -5498,8 +5498,6 @@ abe01.dnscry.pt CNAME .
 *.abe01.dnscry.pt CNAME .
 abn01.dnscry.pt CNAME .
 *.abn01.dnscry.pt CNAME .
-adl01.dnscry.pt CNAME .
-*.adl01.dnscry.pt CNAME .
 akl01.dnscry.pt CNAME .
 *.akl01.dnscry.pt CNAME .
 ams01.dnscry.pt CNAME .
@@ -5512,8 +5510,6 @@ aqx01.dnscry.pt CNAME .
 *.aqx01.dnscry.pt CNAME .
 atl01.dnscry.pt CNAME .
 *.atl01.dnscry.pt CNAME .
-bei01.dnscry.pt CNAME .
-*.bei01.dnscry.pt CNAME .
 blr01.dnscry.pt CNAME .
 *.blr01.dnscry.pt CNAME .
 bne01.dnscry.pt CNAME .
@@ -5600,8 +5596,6 @@ jax01.dnscry.pt CNAME .
 *.jax01.dnscry.pt CNAME .
 jhb01.dnscry.pt CNAME .
 *.jhb01.dnscry.pt CNAME .
-jkt01.dnscry.pt CNAME .
-*.jkt01.dnscry.pt CNAME .
 jnb01.dnscry.pt CNAME .
 *.jnb01.dnscry.pt CNAME .
 jnb02.dnscry.pt CNAME .
@@ -6198,8 +6192,6 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
