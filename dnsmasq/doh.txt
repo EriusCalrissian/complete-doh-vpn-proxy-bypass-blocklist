@@ -7,8 +7,8 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 24 Dec 2026 16:25 UTC
-# Version: 2026.1224.1117.52
+# Last modified: 25 Dec 2026 05:49 UTC
+# Version: 2026.1224.1916.16
 # Syntax: DNSMasq v2.86 or newer
 # Number of entries: 3586
 #
@@ -913,7 +913,6 @@ local=/per01.dnscry.pt/
 local=/phx01.dnscry.pt/
 local=/prg01.dnscry.pt/
 local=/rdd01.dnscry.pt/
-local=/rix01.dnscry.pt/
 local=/sao01.dnscry.pt/
 local=/sea01.dnscry.pt/
 local=/sel02.dnscry.pt/
@@ -2694,6 +2693,7 @@ local=/dns.stud.cloud/
 local=/la-doh.stuptech.com/
 local=/doh.sublime9.xyz/
 local=/doh.suche.org/
+local=/local.sufly.top/
 local=/dns.suhaila.dev/
 local=/resolver.sunet.se/
 local=/doh.sunoaki.net/
