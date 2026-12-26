@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 26 Dec 2026 05:42 UTC
-# Version: 2026.1225.2210.13
+# Last modified: 26 Dec 2026 15:39 UTC
+# Version: 2026.1226.1517.56
 # Syntax: Domains (without subdomains)
-# Number of entries: 15414
+# Number of entries: 15398
 #
 ss.0001.xyz
 ns.00dani.me
@@ -734,17 +734,12 @@ ma.thislife.bostoncareercounselor.com
 areyousure.bostoncareercounselor.com
 brightfuture.bostoncareercounselor.com
 freedih.bostoncareercounselor.com
-frittledb.bostoncareercounselor.com
-frittledsocool.bostoncareercounselor.com
 geometryislife.bostoncareercounselor.com
 get.bostoncareercounselor.com
-ihaveadream.bostoncareercounselor.com
-library.bostoncareercounselor.com
 login.bostoncareercounselor.com
 mathislife.bostoncareercounselor.com
 psecurly-by-void.bostoncareercounselor.com
 school.bostoncareercounselor.com
-studystuff.bostoncareercounselor.com
 thatswhattheywantyoutothink.bostoncareercounselor.com
 ultra.bostoncareercounselor.com
 vcsaxinter.bostoncareercounselor.com
@@ -796,7 +791,6 @@ dns.busold.ws
 dns.butterfly87.sbs
 imaal.byu.edu
 dns.c0ntroller.de
-kaka3yd.cactostel.site
 jujuba.cafuringa.org
 dns.cahlen.com
 aduhai.caksono.com
@@ -2861,7 +2855,6 @@ reading.englishpapers.online
 study.englishpapers.online
 stufy.englishpapers.online
 sutausfjsajfas.englishpapers.online
-s2.eniqx.online
 owenforzono.entergod.com
 owenforzonoiseeyou.entergod.com
 daydreaming.env.pm
@@ -4075,7 +4068,6 @@ dns.mikeliu.org
 dns.mikopono.nl
 rwkdwpwsyv48.mikopono.nl
 dns.millernetwork.uk
-yozoragames.mills-family.us
 color.mine.bz
 nl-nod2.mineweb.cc
 aitkcrev.minhduc.pw
@@ -5896,7 +5888,6 @@ dns.youni.win
 v22013121930515853.yourvserver.net
 fei.youtop.top
 dus.ysbs.uk
-doh.yspv.ru
 op.yt47v.cfd
 dns.ytpom.ru
 dns2.ytpom.ru
@@ -6674,15 +6665,11 @@ aoxlink.com
 aoxlink.info
 aoxlink.net
 aoxnetwork.com
-aoxnetwork.net
 aoxnetwork.org
 aoxquest.com
 aoxsave.cc
-aoxshare.net
 aoxspeed.cc
 aoxspeed.net
-aoxtech.cc
-aoxvnet.com
 aoxvpn.co
 aoxvpn.com
 aoxvpn.io
@@ -7989,7 +7976,6 @@ defyxvpn.com
 dehb.ru
 delgombe.be
 deli-canzone.com
-demonzero.space
 demy.name
 dengefizyo.com
 dengta12.com
@@ -9233,7 +9219,6 @@ freloop.com
 french-vpn.com
 fresh-mint-market.com
 friendlysum.com
-frogierecatontop.shop
 frogiesarcade.com
 frogiesarcade.dev
 frogiesarcade.net
@@ -11670,7 +11655,6 @@ nebulaholding.com
 nebulaproxy.io
 nectar39.quest
 nekobox.tools
-nekoray.help
 nekoray.org
 nelsonleung.org
 neo-vpn.ink
@@ -12312,7 +12296,6 @@ poo3m.com
 pork.beer
 pork.icu
 pork.immo
-porkssr.com
 portbj.xyz
 portbuddy.dev
 portionsigh.com
@@ -12372,7 +12355,6 @@ privado.io
 privado.live
 privado.wtf
 privadovpn.com
-privadovpn.lol
 privana.ru
 privatebard.com
 privategatevpn.com
@@ -13327,6 +13309,7 @@ speedvpn.homes
 speedycdn.fun
 speedycdn.space
 speedycdn.xyz
+speedyth.com
 spicevpn.com
 spide.network
 spider.cloud
@@ -14661,6 +14644,7 @@ vpnzaychik.ru
 vpnzebra.com
 vpnzo-application.com
 vpork.com
+vpr.lol
 vprskun.com
 vptskmzra.com
 vpvpay.ru

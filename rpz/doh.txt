@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798236600 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798283820 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 26 Dec 2026 05:42 UTC
-; Version: 2026.1225.2210.04
+; Last modified: 26 Dec 2026 15:39 UTC
+; Version: 2026.1226.1117.52
 ; Syntax: RPZ
-; Number of entries: 7154
+; Number of entries: 7150
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -4732,8 +4732,6 @@ pub.am.dns24.online CNAME .
 *.pub.am.dns24.online CNAME .
 ducknuld.online CNAME .
 *.ducknuld.online CNAME .
-s2.eniqx.online CNAME .
-*.s2.eniqx.online CNAME .
 excelkin.online CNAME .
 *.excelkin.online CNAME .
 herkes.online CNAME .
@@ -6168,8 +6166,6 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .

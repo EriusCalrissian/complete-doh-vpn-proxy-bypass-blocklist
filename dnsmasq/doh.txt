@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 26 Dec 2026 05:42 UTC
-# Version: 2026.1225.2210.04
+# Last modified: 26 Dec 2026 15:39 UTC
+# Version: 2026.1226.1117.52
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3577
+# Number of entries: 3575
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -1172,7 +1172,6 @@ local=/dns.engineer-lib.ru/
 local=/dnssec.dns.enginyring.com/
 local=/dns01.enginyring.com/
 local=/dns02.enginyring.com/
-local=/s2.eniqx.online/
 local=/cats.envell.space/
 local=/dns.envs.net/
 local=/dns.enzomtp.party/
@@ -3037,7 +3036,6 @@ local=/adguard.youler.com/
 local=/dns.youni.win/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
-local=/doh.yspv.ru/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
 local=/dns.yu.dev/
