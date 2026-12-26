@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 25 Dec 2026 16:29 UTC
-# Version: 2026.1225.1517.21
+# Last modified: 26 Dec 2026 05:42 UTC
+# Version: 2026.1225.2210.13
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 15423
+# Number of entries: 15414
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -739,7 +739,6 @@ local=/frittledsocool.bostoncareercounselor.com/
 local=/geometryislife.bostoncareercounselor.com/
 local=/get.bostoncareercounselor.com/
 local=/ihaveadream.bostoncareercounselor.com/
-local=/learningaboutjob.bostoncareercounselor.com/
 local=/library.bostoncareercounselor.com/
 local=/login.bostoncareercounselor.com/
 local=/mathislife.bostoncareercounselor.com/
@@ -6607,7 +6606,6 @@ local=/amnezia-vpn.help/
 local=/amosstudios.com/
 local=/amosvpn.com/
 local=/amplitude-go.com/
-local=/amvpn.help/
 local=/amysecure.com/
 local=/amytele.co/
 local=/amytelecom.info/
@@ -6674,7 +6672,6 @@ local=/aoxjiasu.com/
 local=/aoxjsq666.com/
 local=/aoxlink.com/
 local=/aoxlink.info/
-local=/aoxlink.io/
 local=/aoxlink.net/
 local=/aoxnetwork.com/
 local=/aoxnetwork.net/
@@ -6709,7 +6706,6 @@ local=/aplusvpn.com/
 local=/apolloskeep.com/
 local=/aportvpn.com/
 local=/app-kuailian.cn/
-local=/app-letsvpn.com/
 local=/app707.org/
 local=/app77.org/
 local=/apple-fun.ru/
@@ -7810,7 +7806,6 @@ local=/continentalvpn.xyz/
 local=/cookingvpn.xyz/
 local=/cookshowroom.org/
 local=/cool-proxy.net/
-local=/coolervpn.help/
 local=/coproxy.io/
 local=/copvpn.com/
 local=/coralandcurrent.com/
@@ -9361,6 +9356,7 @@ local=/getboost.app/
 local=/getclashn.org/
 local=/getcloak.com/
 local=/getdatafrom.top/
+local=/getdealsteal.com/
 local=/getdnsapi.net/
 local=/getexpress-vpn.company/
 local=/getflclash.org/
@@ -12250,8 +12246,6 @@ local=/planet-free-vpn.net/
 local=/planet-vpn.net/
 local=/planet-vpn-free.net/
 local=/planet-vpn-free.ru/
-local=/planet-vpn-rus.com/
-local=/planet-vpn-rus.net/
 local=/planet-vpnfree.net/
 local=/planetconfig.com/
 local=/planetfree-vpn.com/
@@ -13798,7 +13792,6 @@ local=/toptip.cc/
 local=/topvpn.cc/
 local=/topvpn-fr.com/
 local=/topvpnguides.com/
-local=/tor2web.fi/
 local=/tor2web.io/
 local=/tor2web.it/
 local=/tor2web.ru/
@@ -14729,7 +14722,6 @@ local=/wdycenter.com/
 local=/wdyserver.com/
 local=/we-make.org/
 local=/weaang.co/
-local=/wealthify.fr/
 local=/weariron.com/
 local=/wearproxy.com/
 local=/weather-doc.com/
@@ -14780,7 +14772,6 @@ local=/weiykeji.cn/
 local=/wellpoint.com/
 local=/weontoplmsbauchi.online/
 local=/weproxy.me/
-local=/werevpn.help/
 local=/westmgreen.com/
 local=/wevpn.com/
 local=/wevz3b.xyz/
