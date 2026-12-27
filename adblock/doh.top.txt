@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 26 Dec 2026 15:39 UTC
-! Version: 2026.1226.0805.11
+! Last modified: 27 Dec 2026 16:03 UTC
+! Version: 2026.1227.0801.33
 ! Syntax: AdBlock
-! Number of entries: 306
+! Number of entries: 305
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -310,7 +310,6 @@
 ||xbox-dns.ru^
 ||xenergy.cc^
 ||xholgm.top^
-||xie.ke^
 ||xn--durhre-yxa.de^
 ||your-dns.run^
 ||yovbak.com^

@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798283820 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798384980 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 26 Dec 2026 15:39 UTC
-; Version: 2026.1226.1117.52
+; Last modified: 27 Dec 2026 16:03 UTC
+; Version: 2026.1227.1523.04
 ; Syntax: RPZ
-; Number of entries: 7150
+; Number of entries: 7144
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -1440,8 +1440,6 @@ dns.mochalka.com CNAME .
 *.dns.mochalka.com CNAME .
 dns.moonssif.com CNAME .
 *.dns.moonssif.com CNAME .
-e23a.mooo.com CNAME .
-*.e23a.mooo.com CNAME .
 feellike.mooo.com CNAME .
 *.feellike.mooo.com CNAME .
 helsh0ru5.mooo.com CNAME .
@@ -1532,6 +1530,8 @@ ns3.com CNAME .
 *.ns3.com CNAME .
 nsown.com CNAME .
 *.nsown.com CNAME .
+doh.nudns.com CNAME .
+*.doh.nudns.com CNAME .
 dns.numerus.com CNAME .
 *.dns.numerus.com CNAME .
 dns.nxsyspro.com CNAME .
@@ -3984,8 +3984,6 @@ dns.crystalyx.net CNAME .
 *.dns.crystalyx.net CNAME .
 nanopi.cybergroove.net CNAME .
 *.nanopi.cybergroove.net CNAME .
-dns2.cybrespace.net CNAME .
-*.dns2.cybrespace.net CNAME .
 dns.cynthialabs.net CNAME .
 *.dns.cynthialabs.net CNAME .
 fr.dalockd.net CNAME .
@@ -4086,6 +4084,8 @@ kevinss-us-1.kevinss886.de5.net CNAME .
 *.kevinss-us-1.kevinss886.de5.net CNAME .
 dns.deadsec.net CNAME .
 *.dns.deadsec.net CNAME .
+public.deepdns.net CNAME .
+*.public.deepdns.net CNAME .
 adguard.depieri.net CNAME .
 *.adguard.depieri.net CNAME .
 adguard.lege.despagne.net CNAME .
@@ -5542,8 +5542,6 @@ eyg01.dnscry.pt CNAME .
 *.eyg01.dnscry.pt CNAME .
 fet02.dnscry.pt CNAME .
 *.fet02.dnscry.pt CNAME .
-fnt01.dnscry.pt CNAME .
-*.fnt01.dnscry.pt CNAME .
 fra01.dnscry.pt CNAME .
 *.fra01.dnscry.pt CNAME .
 fra02.dnscry.pt CNAME .
@@ -5596,8 +5594,6 @@ lax02.dnscry.pt CNAME .
 *.lax02.dnscry.pt CNAME .
 lis01.dnscry.pt CNAME .
 *.lis01.dnscry.pt CNAME .
-lis02.dnscry.pt CNAME .
-*.lis02.dnscry.pt CNAME .
 llk01.dnscry.pt CNAME .
 *.llk01.dnscry.pt CNAME .
 lon01.dnscry.pt CNAME .
@@ -5614,8 +5610,6 @@ mel01.dnscry.pt CNAME .
 *.mel01.dnscry.pt CNAME .
 mia01.dnscry.pt CNAME .
 *.mia01.dnscry.pt CNAME .
-mil01.dnscry.pt CNAME .
-*.mil01.dnscry.pt CNAME .
 moe01.dnscry.pt CNAME .
 *.moe01.dnscry.pt CNAME .
 mow01.dnscry.pt CNAME .
@@ -6166,6 +6160,8 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
+doh.yspv.ru CNAME .
+*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -6754,8 +6750,6 @@ adguard.quydang.name.vn CNAME .
 *.adguard.quydang.name.vn CNAME .
 phongg.vn CNAME .
 *.phongg.vn CNAME .
-dns.valbatos.pro.vn CNAME .
-*.dns.valbatos.pro.vn CNAME .
 dns.vietdns.vn CNAME .
 *.dns.vietdns.vn CNAME .
 kids.vietdns.vn CNAME .

@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 26 Dec 2026 15:39 UTC
-# Version: 2026.1226.1117.52
+# Last modified: 27 Dec 2026 16:03 UTC
+# Version: 2026.1227.1523.04
 # Syntax: Domains Wildcard (without subdomains)
-# Number of entries: 3575
+# Number of entries: 3572
 #
 *.ss.0001.xyz
 *.ns.00dani.me
@@ -659,7 +659,6 @@
 *.gc.cyberbeta.cn
 *.nanopi.cybergroove.net
 *.dns.cybertonic.tech
-*.dns2.cybrespace.net
 *.dns.cynthialabs.net
 *.nextcloud.d-alahmad.de
 *.dns.d365.in
@@ -757,6 +756,7 @@
 *.k03.dedyn.io
 *.unraid.dedyn.io
 *.dns.deekshith.in
+*.public.deepdns.net
 *.doh.defaultroutes.de
 *.de.deghy.ir
 *.dns.dekedin.me
@@ -854,7 +854,6 @@
 *.dus03.dnscry.pt
 *.eyg01.dnscry.pt
 *.fet02.dnscry.pt
-*.fnt01.dnscry.pt
 *.fra01.dnscry.pt
 *.fra02.dnscry.pt
 *.geg01.dnscry.pt
@@ -881,7 +880,6 @@
 *.lax01.dnscry.pt
 *.lax02.dnscry.pt
 *.lis01.dnscry.pt
-*.lis02.dnscry.pt
 *.llk01.dnscry.pt
 *.lon01.dnscry.pt
 *.los02.dnscry.pt
@@ -890,7 +888,6 @@
 *.mci01.dnscry.pt
 *.mel01.dnscry.pt
 *.mia01.dnscry.pt
-*.mil01.dnscry.pt
 *.moe01.dnscry.pt
 *.mow01.dnscry.pt
 *.mrs01.dnscry.pt
@@ -1981,7 +1978,6 @@
 *.dns.moondip.net
 *.dns.moonssif.com
 *.dns.moonwx.net
-*.e23a.mooo.com
 *.feellike.mooo.com
 *.helsh0ru5.mooo.com
 *.riga91197.mooo.com
@@ -2191,6 +2187,7 @@
 *.dns1.ntus.io
 *.dns.nubecita.biz
 *.dns2.nubecita.biz
+*.doh.nudns.com
 *.doh.nukys.ca
 *.irgrdns.nullapp.xyz
 *.dns.nullgate.net
@@ -2383,7 +2380,6 @@
 *.dns.privateservices.pro
 *.de.dns.privex.io
 *.nl.dns.privex.io
-*.dns.valbatos.pro.vn
 *.home.promteh37.ru
 *.adg.proprietarypenguin.com
 *.dns.proprietarypenguin.com
@@ -3036,6 +3032,7 @@
 *.dns.youni.win
 *.fei.youtop.top
 *.dus.ysbs.uk
+*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.dns.yu.dev

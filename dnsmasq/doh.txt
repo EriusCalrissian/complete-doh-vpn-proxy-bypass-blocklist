@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 26 Dec 2026 15:39 UTC
-# Version: 2026.1226.1117.52
+# Last modified: 27 Dec 2026 16:03 UTC
+# Version: 2026.1227.1523.04
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3575
+# Number of entries: 3572
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -659,7 +659,6 @@ local=/qual.cuprum.ru/
 local=/gc.cyberbeta.cn/
 local=/nanopi.cybergroove.net/
 local=/dns.cybertonic.tech/
-local=/dns2.cybrespace.net/
 local=/dns.cynthialabs.net/
 local=/nextcloud.d-alahmad.de/
 local=/dns.d365.in/
@@ -757,6 +756,7 @@ local=/frank-web.dedyn.io/
 local=/k03.dedyn.io/
 local=/unraid.dedyn.io/
 local=/dns.deekshith.in/
+local=/public.deepdns.net/
 local=/doh.defaultroutes.de/
 local=/de.deghy.ir/
 local=/dns.dekedin.me/
@@ -854,7 +854,6 @@ local=/dus02.dnscry.pt/
 local=/dus03.dnscry.pt/
 local=/eyg01.dnscry.pt/
 local=/fet02.dnscry.pt/
-local=/fnt01.dnscry.pt/
 local=/fra01.dnscry.pt/
 local=/fra02.dnscry.pt/
 local=/geg01.dnscry.pt/
@@ -881,7 +880,6 @@ local=/las01.dnscry.pt/
 local=/lax01.dnscry.pt/
 local=/lax02.dnscry.pt/
 local=/lis01.dnscry.pt/
-local=/lis02.dnscry.pt/
 local=/llk01.dnscry.pt/
 local=/lon01.dnscry.pt/
 local=/los02.dnscry.pt/
@@ -890,7 +888,6 @@ local=/man01.dnscry.pt/
 local=/mci01.dnscry.pt/
 local=/mel01.dnscry.pt/
 local=/mia01.dnscry.pt/
-local=/mil01.dnscry.pt/
 local=/moe01.dnscry.pt/
 local=/mow01.dnscry.pt/
 local=/mrs01.dnscry.pt/
@@ -1981,7 +1978,6 @@ local=/dns.mooncheng.top/
 local=/dns.moondip.net/
 local=/dns.moonssif.com/
 local=/dns.moonwx.net/
-local=/e23a.mooo.com/
 local=/feellike.mooo.com/
 local=/helsh0ru5.mooo.com/
 local=/riga91197.mooo.com/
@@ -2191,6 +2187,7 @@ local=/dns.ntr.lol/
 local=/dns1.ntus.io/
 local=/dns.nubecita.biz/
 local=/dns2.nubecita.biz/
+local=/doh.nudns.com/
 local=/doh.nukys.ca/
 local=/irgrdns.nullapp.xyz/
 local=/dns.nullgate.net/
@@ -2383,7 +2380,6 @@ local=/test.privatenode.ru/
 local=/dns.privateservices.pro/
 local=/de.dns.privex.io/
 local=/nl.dns.privex.io/
-local=/dns.valbatos.pro.vn/
 local=/home.promteh37.ru/
 local=/adg.proprietarypenguin.com/
 local=/dns.proprietarypenguin.com/
@@ -3036,6 +3032,7 @@ local=/adguard.youler.com/
 local=/dns.youni.win/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
+local=/doh.yspv.ru/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
 local=/dns.yu.dev/
