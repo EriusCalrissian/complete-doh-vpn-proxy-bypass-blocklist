@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 28 Dec 2026 06:07 UTC
-# Version: 2026.1227.1917.24
+# Last modified: 28 Dec 2026 19:58 UTC
+# Version: 2026.1228.1514.18
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3571
+# Number of entries: 3568
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -858,7 +858,6 @@ local=/fra01.dnscry.pt/
 local=/fra02.dnscry.pt/
 local=/geg01.dnscry.pt/
 local=/grr01.dnscry.pt/
-local=/haf01.dnscry.pt/
 local=/han01.dnscry.pt/
 local=/hel01.dnscry.pt/
 local=/hkg01.dnscry.pt/
@@ -3031,7 +3030,6 @@ local=/adguard.youler.com/
 local=/dns.youni.win/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
-local=/doh.yspv.ru/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
 local=/dns.yu.dev/
@@ -3201,7 +3199,6 @@ local=/cynntex.fun/
 local=/daverotaquio.net/
 local=/dd44ru5ogao8vagvww.ru/
 local=/dedidl.com/
-local=/deep-henchman-excuse.cfd/
 local=/deflectordns.com/
 local=/dehb.ru/
 local=/delgombe.be/

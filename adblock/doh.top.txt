@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 27 Dec 2026 16:03 UTC
-! Version: 2026.1227.0801.33
+! Last modified: 28 Dec 2026 19:58 UTC
+! Version: 2026.1228.1514.24
 ! Syntax: AdBlock
-! Number of entries: 305
+! Number of entries: 304
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -65,6 +65,7 @@
 ||waterfox-ohttp-relay.fastly-edge.com^
 ||ns1.fdn.fr^
 ||doh.ffmuc.net^
+||doh.flashstart.com^
 ||dns.gamban.com^
 ||moph.go.th^
 ||dns.google.com^
@@ -94,7 +95,6 @@
 ||ns.net.kg^
 ||httpdns.n.netease.com^
 ||dns.nextdns.io^
-||edge.nextdns.io^
 ||steering.nextdns.io^
 ||odvr.nic.cz^
 ||dns.njal.la^
@@ -184,7 +184,6 @@
 ||cryptostorm.is^
 ||cryptroute.com^
 ||cynntex.fun^
-||deep-henchman-excuse.cfd^
 ||dingdangnao.com^
 ||dns.expert^
 ||dns.google^

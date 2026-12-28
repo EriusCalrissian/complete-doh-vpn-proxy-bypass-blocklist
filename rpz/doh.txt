@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798399020 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798470840 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 06:07 UTC
-; Version: 2026.1227.1917.24
+; Last modified: 28 Dec 2026 19:58 UTC
+; Version: 2026.1228.1514.18
 ; Syntax: RPZ
-; Number of entries: 7142
+; Number of entries: 7136
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -354,8 +354,6 @@ ns.cd CNAME .
 *.ns.cd CNAME .
 dns.keweon.center CNAME .
 *.dns.keweon.center CNAME .
-deep-henchman-excuse.cfd CNAME .
-*.deep-henchman-excuse.cfd CNAME .
 ajlxwk4kedu5.absq.ch CNAME .
 *.ajlxwk4kedu5.absq.ch CNAME .
 pebdbvi58gbc.absq.ch CNAME .
@@ -5550,8 +5548,6 @@ geg01.dnscry.pt CNAME .
 *.geg01.dnscry.pt CNAME .
 grr01.dnscry.pt CNAME .
 *.grr01.dnscry.pt CNAME .
-haf01.dnscry.pt CNAME .
-*.haf01.dnscry.pt CNAME .
 han01.dnscry.pt CNAME .
 *.han01.dnscry.pt CNAME .
 hel01.dnscry.pt CNAME .
@@ -6158,8 +6154,6 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
