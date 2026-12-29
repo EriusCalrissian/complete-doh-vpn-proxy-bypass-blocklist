@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798470840 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798557360 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 19:58 UTC
-; Version: 2026.1228.1514.18
+; Last modified: 29 Dec 2026 17:10 UTC
+; Version: 2026.1229.1516.21
 ; Syntax: RPZ
-; Number of entries: 7136
+; Number of entries: 7134
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -6154,6 +6154,8 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
+doh.yspv.ru CNAME .
+*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -6428,8 +6430,6 @@ ad.kccsl.top CNAME .
 *.ad.kccsl.top CNAME .
 blog.kimiblock.top CNAME .
 *.blog.kimiblock.top CNAME .
-lesuo.top CNAME .
-*.lesuo.top CNAME .
 10.ln7371.top CNAME .
 *.10.ln7371.top CNAME .
 xm.ln7371.top CNAME .
@@ -6490,8 +6490,6 @@ bwh.why4free.top CNAME .
 *.bwh.why4free.top CNAME .
 wiqi.top CNAME .
 *.wiqi.top CNAME .
-xholgm.top CNAME .
-*.xholgm.top CNAME .
 agh.xinfeng16m.top CNAME .
 *.agh.xinfeng16m.top CNAME .
 dns.ycode.top CNAME .
