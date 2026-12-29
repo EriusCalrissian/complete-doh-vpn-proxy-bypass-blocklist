@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 28 Dec 2026 19:58 UTC
-# Version: 2026.1228.1514.27
+# Last modified: 29 Dec 2026 06:57 UTC
+# Version: 2026.1228.2314.24
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 15381
+# Number of entries: 15382
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -721,7 +721,6 @@ local=/g.eometryislife.bostoncareercounselor.com/
 local=/sc.ienceislife.bostoncareercounselor.com/
 local=/mathisl.ife.bostoncareercounselor.com/
 local=/freedih.bostoncareercounselor.com/
-local=/geometryislife.bostoncareercounselor.com/
 local=/login.bostoncareercounselor.com/
 local=/mathislife.bostoncareercounselor.com/
 local=/school.bostoncareercounselor.com/
@@ -1984,6 +1983,7 @@ local=/nigan.goooalir.co.uk/
 local=/sefid.goooalir.co.uk/
 local=/ag.hostme.co.il/
 local=/support.infinityhalo.co.uk/
+local=/hcpss.keriss.co.id/
 local=/sammyspawnedhotspot.keriss.co.id/
 local=/dns.kloiber.co.at/
 local=/dns2.kloiber.co.at/
@@ -4481,6 +4481,7 @@ local=/ns4.opennameserver.org/
 local=/httpdns.ocloud.oppomobile.com/
 local=/httpdns.push.oppomobile.com/
 local=/clashroyale.opticalize.com/
+local=/jazz-band-goated.malam.or.id/
 local=/dns.eu-frankfurt-1.oraclecloud.com/
 local=/dns.uk-london-1.oraclecloud.com/
 local=/dns.us-ashburn-1.oraclecloud.com/
@@ -4915,6 +4916,7 @@ local=/hi.ryuflowing.org/
 local=/f1.dns.s3cure.me/
 local=/doh.sa-sa.eu/
 local=/pojkldfsdn.sdjkfnm.saahee.cn/
+local=/scienceforkids.saahee.cn/
 local=/ksd-resource.sababat.com/
 local=/adguard.app.sabino.pro/
 local=/pns2.sadraidc.com/
@@ -5518,6 +5520,7 @@ local=/maybe7667.twilightparadox.com/
 local=/dns.twnic.tw/
 local=/adguard.twotigers.xyz/
 local=/dns.txq.life/
+local=/www-proxy.tykki.cyou/
 local=/ad.tzockt.beer/
 local=/blokuj.ujwie.co/
 local=/nitter.ujwie.co/
@@ -7206,8 +7209,6 @@ local=/bgvpn.com/
 local=/bichvpn.ru/
 local=/bienna.ru/
 local=/bigbang.pics/
-local=/bigdih.shop/
-local=/bigdihuptheahh.buzz/
 local=/bigma.org/
 local=/bigmoney.cc/
 local=/bigquerycdn.com/
@@ -7289,7 +7290,6 @@ local=/bocaplanet.com/
 local=/boccc.co/
 local=/boda12306.com/
 local=/bodvpn.com/
-local=/bog-bot.cfd/
 local=/boi9osyg1uwtyafn.com/
 local=/boldridges.com/
 local=/bolehvpn.net/
@@ -14839,6 +14839,7 @@ local=/wsbdgef.com/
 local=/wssht.to/
 local=/wssss.shop/
 local=/wtjfiij.com/
+local=/wtools.eu/
 local=/wtysublink.com/
 local=/wuat2.xyz/
 local=/wuli009821.net/

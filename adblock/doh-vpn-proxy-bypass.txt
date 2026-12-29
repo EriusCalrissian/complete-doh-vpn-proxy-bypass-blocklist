@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 28 Dec 2026 19:58 UTC
-! Version: 2026.1228.1514.27
+! Last modified: 29 Dec 2026 06:57 UTC
+! Version: 2026.1228.2314.24
 ! Syntax: AdBlock
-! Number of entries: 15381
+! Number of entries: 15382
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -722,7 +722,6 @@
 ||sc.ienceislife.bostoncareercounselor.com^
 ||mathisl.ife.bostoncareercounselor.com^
 ||freedih.bostoncareercounselor.com^
-||geometryislife.bostoncareercounselor.com^
 ||login.bostoncareercounselor.com^
 ||mathislife.bostoncareercounselor.com^
 ||school.bostoncareercounselor.com^
@@ -1985,6 +1984,7 @@
 ||sefid.goooalir.co.uk^
 ||ag.hostme.co.il^
 ||support.infinityhalo.co.uk^
+||hcpss.keriss.co.id^
 ||sammyspawnedhotspot.keriss.co.id^
 ||dns.kloiber.co.at^
 ||dns2.kloiber.co.at^
@@ -4482,6 +4482,7 @@
 ||httpdns.ocloud.oppomobile.com^
 ||httpdns.push.oppomobile.com^
 ||clashroyale.opticalize.com^
+||jazz-band-goated.malam.or.id^
 ||dns.eu-frankfurt-1.oraclecloud.com^
 ||dns.uk-london-1.oraclecloud.com^
 ||dns.us-ashburn-1.oraclecloud.com^
@@ -4916,6 +4917,7 @@
 ||f1.dns.s3cure.me^
 ||doh.sa-sa.eu^
 ||pojkldfsdn.sdjkfnm.saahee.cn^
+||scienceforkids.saahee.cn^
 ||ksd-resource.sababat.com^
 ||adguard.app.sabino.pro^
 ||pns2.sadraidc.com^
@@ -5519,6 +5521,7 @@
 ||dns.twnic.tw^
 ||adguard.twotigers.xyz^
 ||dns.txq.life^
+||www-proxy.tykki.cyou^
 ||ad.tzockt.beer^
 ||blokuj.ujwie.co^
 ||nitter.ujwie.co^
@@ -7207,8 +7210,6 @@
 ||bichvpn.ru^
 ||bienna.ru^
 ||bigbang.pics^
-||bigdih.shop^
-||bigdihuptheahh.buzz^
 ||bigma.org^
 ||bigmoney.cc^
 ||bigquerycdn.com^
@@ -7290,7 +7291,6 @@
 ||boccc.co^
 ||boda12306.com^
 ||bodvpn.com^
-||bog-bot.cfd^
 ||boi9osyg1uwtyafn.com^
 ||boldridges.com^
 ||bolehvpn.net^
@@ -14840,6 +14840,7 @@
 ||wssht.to^
 ||wssss.shop^
 ||wtjfiij.com^
+||wtools.eu^
 ||wtysublink.com^
 ||wuat2.xyz^
 ||wuli009821.net^
