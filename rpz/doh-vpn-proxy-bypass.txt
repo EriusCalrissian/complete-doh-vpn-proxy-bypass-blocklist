@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798557360 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798600380 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete DoH/VPN/Tor/Proxy Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 17:10 UTC
-; Version: 2026.1229.1516.31
+; Last modified: 30 Dec 2026 06:05 UTC
+; Version: 2026.1230.0313.57
 ; Syntax: RPZ
-; Number of entries: 30752
+; Number of entries: 30758
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -4360,12 +4360,6 @@ boostqz.com CNAME .
 *.boostqz.com CNAME .
 boowuu.com CNAME .
 *.boowuu.com CNAME .
-freedih.bostoncareercounselor.com CNAME .
-*.freedih.bostoncareercounselor.com CNAME .
-login.bostoncareercounselor.com CNAME .
-*.login.bostoncareercounselor.com CNAME .
-school.bostoncareercounselor.com CNAME .
-*.school.bostoncareercounselor.com CNAME .
 studystuff.bostoncareercounselor.com CNAME .
 *.studystuff.bostoncareercounselor.com CNAME .
 botclassic.com CNAME .
@@ -8968,6 +8962,8 @@ kuailianfast.com CNAME .
 *.kuailianfast.com CNAME .
 kuailiangf.com CNAME .
 *.kuailiangf.com CNAME .
+kuailianivpn.com CNAME .
+*.kuailianivpn.com CNAME .
 kuailianjiasu.com CNAME .
 *.kuailianjiasu.com CNAME .
 kuailianlets.com CNAME .
@@ -10466,6 +10462,8 @@ peakandshutter.com CNAME .
 *.peakandshutter.com CNAME .
 peekproxy.com CNAME .
 *.peekproxy.com CNAME .
+peiqiangw.com CNAME .
+*.peiqiangw.com CNAME .
 peiqianjc.com CNAME .
 *.peiqianjc.com CNAME .
 pendrawer.com CNAME .
@@ -10832,6 +10830,8 @@ proxyrepublic.com CNAME .
 *.proxyrepublic.com CNAME .
 proxyrise.com CNAME .
 *.proxyrise.com CNAME .
+proxyrooms.com CNAME .
+*.proxyrooms.com CNAME .
 proxyscope.com CNAME .
 *.proxyscope.com CNAME .
 proxyscrape.com CNAME .
@@ -12808,6 +12808,8 @@ vpnhub.com CNAME .
 *.vpnhub.com CNAME .
 vpnifyapp.com CNAME .
 *.vpnifyapp.com CNAME .
+vpnimus.com CNAME .
+*.vpnimus.com CNAME .
 vpnincloud.com CNAME .
 *.vpnincloud.com CNAME .
 vpnintouch.com CNAME .
@@ -15520,8 +15522,6 @@ bulletvpn.help CNAME .
 *.bulletvpn.help CNAME .
 byebyedpivpn.help CNAME .
 *.byebyedpivpn.help CNAME .
-byevpn.help CNAME .
-*.byevpn.help CNAME .
 chromeclass.help CNAME .
 *.chromeclass.help CNAME .
 dpivpn.help CNAME .
@@ -19050,6 +19050,8 @@ acexuanfeng.net CNAME .
 *.acexuanfeng.net CNAME .
 aceyunfan.net CNAME .
 *.aceyunfan.net CNAME .
+dns1.adblox.net CNAME .
+*.dns1.adblox.net CNAME .
 adfilter.net CNAME .
 *.adfilter.net CNAME .
 affiliatescn.net CNAME .
@@ -27638,6 +27640,8 @@ teakandtwine.studio CNAME .
 *.teakandtwine.studio CNAME .
 dns.xuming.studio CNAME .
 *.dns.xuming.studio CNAME .
+learnatschool.study CNAME .
+*.learnatschool.study CNAME .
 lomiktra.study CNAME .
 *.lomiktra.study CNAME .
 qivzanel.study CNAME .
@@ -30286,6 +30290,8 @@ offshoreview.xyz CNAME .
 *.offshoreview.xyz CNAME .
 ogonvpn.xyz CNAME .
 *.ogonvpn.xyz CNAME .
+ondevicevpn.xyz CNAME .
+*.ondevicevpn.xyz CNAME .
 orinexa.xyz CNAME .
 *.orinexa.xyz CNAME .
 pandaexpert.xyz CNAME .

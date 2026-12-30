@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798557360 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798600380 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 17:10 UTC
-; Version: 2026.1229.1516.21
+; Last modified: 30 Dec 2026 06:05 UTC
+; Version: 2026.1230.0313.49
 ; Syntax: RPZ
-; Number of entries: 7134
+; Number of entries: 7132
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -3860,6 +3860,8 @@ resolver2.absolight.net CNAME .
 *.resolver2.absolight.net CNAME .
 resolver3.absolight.net CNAME .
 *.resolver3.absolight.net CNAME .
+dns1.adblox.net CNAME .
+*.dns1.adblox.net CNAME .
 adl.adfilter.net CNAME .
 *.adl.adfilter.net CNAME .
 per.adfilter.net CNAME .
@@ -5562,8 +5564,6 @@ huv01.dnscry.pt CNAME .
 *.huv01.dnscry.pt CNAME .
 iah01.dnscry.pt CNAME .
 *.iah01.dnscry.pt CNAME .
-iev01.dnscry.pt CNAME .
-*.iev01.dnscry.pt CNAME .
 iev02.dnscry.pt CNAME .
 *.iev02.dnscry.pt CNAME .
 ind01.dnscry.pt CNAME .
@@ -5636,8 +5636,6 @@ par01.dnscry.pt CNAME .
 *.par01.dnscry.pt CNAME .
 pdx01.dnscry.pt CNAME .
 *.pdx01.dnscry.pt CNAME .
-ped01.dnscry.pt CNAME .
-*.ped01.dnscry.pt CNAME .
 phx01.dnscry.pt CNAME .
 *.phx01.dnscry.pt CNAME .
 prg01.dnscry.pt CNAME .
