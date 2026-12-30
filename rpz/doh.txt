@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798600380 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798644000 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete Encrypted DNS Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 06:05 UTC
-; Version: 2026.1230.0313.49
+; Last modified: 30 Dec 2026 16:57 UTC
+; Version: 2026.1230.1520.04
 ; Syntax: RPZ
-; Number of entries: 7132
+; Number of entries: 7126
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -546,8 +546,6 @@ dns.tuna.tsinghua.edu.cn CNAME .
 *.dns.tuna.tsinghua.edu.cn CNAME .
 dns.foximao.cn CNAME .
 *.dns.foximao.cn CNAME .
-dns.hshoe.cn CNAME .
-*.dns.hshoe.cn CNAME .
 doh.hugang8.cn CNAME .
 *.doh.hugang8.cn CNAME .
 dns.hujiayucc.cn CNAME .
@@ -1076,8 +1074,6 @@ dns.easyhns.com CNAME .
 *.dns.easyhns.com CNAME .
 dns.edc-pws.com CNAME .
 *.dns.edc-pws.com CNAME .
-dns.edgeburnmedia.com CNAME .
-*.dns.edgeburnmedia.com CNAME .
 dns.efficientdocuments.com CNAME .
 *.dns.efficientdocuments.com CNAME .
 dns.ekinao.com CNAME .
@@ -6152,8 +6148,6 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -6172,8 +6166,6 @@ doh.sb CNAME .
 *.doh.sb CNAME .
 dns.butterfly87.sbs CNAME .
 *.dns.butterfly87.sbs CNAME .
-myatris.sbs CNAME .
-*.myatris.sbs CNAME .
 dnssecure.aluwela.se CNAME .
 *.dnssecure.aluwela.se CNAME .
 dns1.feear.se CNAME .
@@ -6906,6 +6898,8 @@ dns.354688.xyz CNAME .
 *.dns.354688.xyz CNAME .
 xjpdns.354688.xyz CNAME .
 *.xjpdns.354688.xyz CNAME .
+3dcosas.xyz CNAME .
+*.3dcosas.xyz CNAME .
 n.5201344.xyz CNAME .
 *.n.5201344.xyz CNAME .
 adguard2.546413.xyz CNAME .
