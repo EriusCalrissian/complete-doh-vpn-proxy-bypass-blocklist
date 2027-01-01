@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798758840 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798790700 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete DoH/VPN/Tor/Proxy Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 01 Jan 2027 06:39 UTC
-; Version: 2026.1231.2314.53
+; Last modified: 01 Jan 2027 12:14 UTC
+; Version: 2027.0101.0805.52
 ; Syntax: RPZ
-; Number of entries: 30844
+; Number of entries: 30852
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -2130,6 +2130,8 @@ dns.beardic.cn CNAME .
 *.dns.beardic.cn CNAME .
 adguard.beliefanx.cn CNAME .
 *.adguard.beliefanx.cn CNAME .
+bmjwk.cn CNAME .
+*.bmjwk.cn CNAME .
 bmksmmb.cn CNAME .
 *.bmksmmb.cn CNAME .
 cofowhs.cn CNAME .
@@ -9940,6 +9942,8 @@ ndaccount.com CNAME .
 *.ndaccount.com CNAME .
 nebulaholding.com CNAME .
 *.nebulaholding.com CNAME .
+neelproxy.com CNAME .
+*.neelproxy.com CNAME .
 neiroproxy.com CNAME .
 *.neiroproxy.com CNAME .
 neodon-vpn.com CNAME .
@@ -11162,6 +11166,8 @@ robovpn.com CNAME .
 *.robovpn.com CNAME .
 rock1314.com CNAME .
 *.rock1314.com CNAME .
+rocketprox.com CNAME .
+*.rocketprox.com CNAME .
 rockwhisper.com CNAME .
 *.rockwhisper.com CNAME .
 dns.rogpurs.com CNAME .
@@ -13164,6 +13170,8 @@ witopia.com CNAME .
 *.witopia.com CNAME .
 witopiavpn.com CNAME .
 *.witopiavpn.com CNAME .
+wizardgain.com CNAME .
+*.wizardgain.com CNAME .
 wjpiwixm.com CNAME .
 *.wjpiwixm.com CNAME .
 wkor3yiac4.com CNAME .
@@ -16914,6 +16922,8 @@ getgrass.io CNAME .
 *.getgrass.io CNAME .
 getmdl.io CNAME .
 *.getmdl.io CNAME .
+ghproxy.io CNAME .
+*.ghproxy.io CNAME .
 shadowrocket-app.gitbook.io CNAME .
 *.shadowrocket-app.gitbook.io CNAME .
 batvpn.github.io CNAME .
@@ -26942,8 +26952,6 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .

@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 01 Jan 2027 06:39 UTC
-! Version: 2026.1231.0808.00
+! Last modified: 01 Jan 2027 12:14 UTC
+! Version: 2027.0101.0805.50
 ! Syntax: AdBlock
-! Number of entries: 297
+! Number of entries: 299
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -92,6 +92,7 @@
 ||dns.aa.net.uk^
 ||ns.net.kg^
 ||httpdns.n.netease.com^
+||httpdns-sdk.n.netease.com^
 ||dns.nextdns.io^
 ||steering.nextdns.io^
 ||odvr.nic.cz^
@@ -101,6 +102,7 @@
 ||doh.opendns.com^
 ||familyshield.opendns.com^
 ||resolver1.opendns.com^
+||resolver1-fs.opendns.com^
 ||resolver2.opendns.com^
 ||sandbox.opendns.com^
 ||httpdns.ocloud.oppomobile.com^
@@ -122,7 +124,6 @@
 ||doh-02.spectrum.com^
 ||dns.stormycloud.org^
 ||dns.surfsharkdns.com^
-||dns.switch.ch^
 ||ibksturm.synology.me^
 ||homenet.telecomitalia.it^
 ||sdkconfig.tlivedns.com^
@@ -302,6 +303,7 @@
 ||xbcpb668.com^
 ||xbox-dns.ru^
 ||xenergy.cc^
+||xie.ke^
 ||xn--durhre-yxa.de^
 ||your-dns.run^
 ||yovbak.com^

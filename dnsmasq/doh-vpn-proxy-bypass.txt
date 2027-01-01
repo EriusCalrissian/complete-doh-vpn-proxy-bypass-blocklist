@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 01 Jan 2027 06:39 UTC
-# Version: 2026.1231.2314.53
+# Last modified: 01 Jan 2027 12:14 UTC
+# Version: 2027.0101.0805.52
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 15422
+# Number of entries: 15426
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -5867,7 +5867,6 @@ local=/dns.youni.win/
 local=/v22013121930515853.yourvserver.net/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
-local=/doh.yspv.ru/
 local=/op.yt47v.cfd/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
@@ -7276,6 +7275,7 @@ local=/blufvpn.com/
 local=/blujaysbots.com/
 local=/blurpath.com/
 local=/bmetrics.org/
+local=/bmjwk.cn/
 local=/bmksmmb.cn/
 local=/bn0dghrx.com/
 local=/bnaffred.com/
@@ -9378,6 +9378,7 @@ local=/ghdysd.xyz/
 local=/ghostbrowser.com/
 local=/ghostpath.com/
 local=/ghostproxies.net/
+local=/ghproxy.io/
 local=/giantproxy.xyz/
 local=/gifttrees.us/
 local=/gigatapbot.top/
@@ -11642,6 +11643,7 @@ local=/nebulade.info/
 local=/nebulaholding.com/
 local=/nebulaproxy.io/
 local=/nectar39.quest/
+local=/neelproxy.com/
 local=/neiroproxy.com/
 local=/nekobox.tools/
 local=/nekoray.org/
@@ -12877,6 +12879,7 @@ local=/robocloud.top/
 local=/robovpn.com/
 local=/rock1314.com/
 local=/rocketjiasu.net/
+local=/rocketprox.com/
 local=/rocketube.online/
 local=/rocketvpn.net/
 local=/rocketxvpn.online/
@@ -14839,6 +14842,7 @@ local=/witopia.com/
 local=/witopia.net/
 local=/witopiavpn.com/
 local=/wivpn.help/
+local=/wizardgain.com/
 local=/wjpiwixm.com/
 local=/wkor3yiac4.com/
 local=/wlvpn.com/
