@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 30 Dec 2026 16:57 UTC
-! Version: 2026.1230.0803.56
+! Last modified: 01 Jan 2027 06:39 UTC
+! Version: 2026.1231.0808.00
 ! Syntax: AdBlock
-! Number of entries: 300
+! Number of entries: 297
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -62,7 +62,6 @@
 ||dns.digitale-gesellschaft.ch^
 ||dns.digitalsize.net^
 ||dotserver.douyucdn.cn^
-||waterfox-ohttp-relay.fastly-edge.com^
 ||ns1.fdn.fr^
 ||doh.ffmuc.net^
 ||dns.gamban.com^
@@ -78,7 +77,6 @@
 ||mask-h2.icloud.com^
 ||http-dns.imoim.net^
 ||httpdns.kwd.inkuai.com^
-||dns.qiyipic.iqiyi.com^
 ||dns.iqiyi.com^
 ||doh.iqiyi.com^
 ||dns.jd.com^
@@ -128,7 +126,6 @@
 ||ibksturm.synology.me^
 ||homenet.telecomitalia.it^
 ||sdkconfig.tlivedns.com^
-||dns.twnic.tw^
 ||dns.umbrella.com^
 ||doh.umbrella.com^
 ||adsl.viettel.vn^

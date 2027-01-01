@@ -7,10 +7,10 @@
 # Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 # Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 30 Dec 2026 16:57 UTC
-# Version: 2026.1230.1520.04
+# Last modified: 01 Jan 2027 06:39 UTC
+# Version: 2026.1231.1914.27
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3563
+# Number of entries: 3564
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -2132,6 +2132,7 @@ local=/odvr.nic.cz/
 local=/dns.niccoli.cc/
 local=/dns.nick-slowinski.de/
 local=/dns.nicolas.vip/
+local=/dns.nicolas-dorriere.fr/
 local=/doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/
 local=/dns1.nielsdb.be/
 local=/adguard.nielsenhost.dk/
@@ -2919,7 +2920,6 @@ local=/dns.engineer.web.id/
 local=/dns.jsd.web.id/
 local=/dns.reytech.web.id/
 local=/doh.this.web.id/
-local=/dns6.web.id/
 local=/h4g3z1-doh.web.app/
 local=/panser.web.id/
 local=/quadrogramma.vps.webdock.cloud/
@@ -3027,6 +3027,7 @@ local=/adguard.youler.com/
 local=/dns.youni.win/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
+local=/doh.yspv.ru/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
 local=/dns.yu.dev/
