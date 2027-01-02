@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798830840 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798877100 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: Complete DoH/VPN/Tor/Proxy Bypass Blocklist - incl. dnsbunker.org
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ; Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 02 Jan 2027 05:56 UTC
-; Version: 2027.0101.1914.11
+; Last modified: 02 Jan 2027 16:11 UTC
+; Version: 2027.0102.0805.41
 ; Syntax: RPZ
-; Number of entries: 30854
+; Number of entries: 30856
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -2300,6 +2300,8 @@ cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn CNAME .
 *.cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn CNAME .
 us.sc92.cn CNAME .
 *.us.sc92.cn CNAME .
+sfsso.cn CNAME .
+*.sfsso.cn CNAME .
 smfqhpw.cn CNAME .
 *.smfqhpw.cn CNAME .
 spbyjzu.cn CNAME .
@@ -6204,6 +6206,8 @@ dns.edc-pws.com CNAME .
 *.dns.edc-pws.com CNAME .
 edcdco.com CNAME .
 *.edcdco.com CNAME .
+eddyvpn.com CNAME .
+*.eddyvpn.com CNAME .
 edge-invite.com CNAME .
 *.edge-invite.com CNAME .
 edgedcircles.com CNAME .
@@ -9728,8 +9732,6 @@ multiplydose.com CNAME .
 *.multiplydose.com CNAME .
 mupingbee.com CNAME .
 *.mupingbee.com CNAME .
-mxvhiahu.com CNAME .
-*.mxvhiahu.com CNAME .
 mxvszrpta.com CNAME .
 *.mxvszrpta.com CNAME .
 mxwljsq.com CNAME .
@@ -10822,6 +10824,8 @@ proxylokky.com CNAME .
 *.proxylokky.com CNAME .
 list.proxyloom.com CNAME .
 *.list.proxyloom.com CNAME .
+proxymefree.com CNAME .
+*.proxymefree.com CNAME .
 proxymesh.com CNAME .
 *.proxymesh.com CNAME .
 proxymgr.com CNAME .
@@ -10832,6 +10836,8 @@ proxymtg.com CNAME .
 *.proxymtg.com CNAME .
 proxymule.com CNAME .
 *.proxymule.com CNAME .
+proxyoku.com CNAME .
+*.proxyoku.com CNAME .
 proxyorb.com CNAME .
 *.proxyorb.com CNAME .
 proxypatch.com CNAME .
@@ -11636,8 +11642,6 @@ speedssh.com CNAME .
 *.speedssh.com CNAME .
 speedsvpn.com CNAME .
 *.speedsvpn.com CNAME .
-speedyth.com CNAME .
-*.speedyth.com CNAME .
 spicevpn.com CNAME .
 *.spicevpn.com CNAME .
 www-testus.spiderprx.com CNAME .
@@ -15438,6 +15442,8 @@ ikuuu.fyi CNAME .
 *.ikuuu.fyi CNAME .
 iphoneget.fyi CNAME .
 *.iphoneget.fyi CNAME .
+sokemirror.fyi CNAME .
+*.sokemirror.fyi CNAME .
 greenhubtx.ga CNAME .
 *.greenhubtx.ga CNAME .
 zkit.above.gay CNAME .
@@ -19098,8 +19104,6 @@ airvpnapp.net CNAME .
 *.airvpnapp.net CNAME .
 aiyunjiasu.net CNAME .
 *.aiyunjiasu.net CNAME .
-adguard.ajinga.net CNAME .
-*.adguard.ajinga.net CNAME .
 akakamaized.net CNAME .
 *.akakamaized.net CNAME .
 akamai360.net CNAME .
@@ -21518,8 +21522,6 @@ ns2.flodns.net CNAME .
 *.ns2.flodns.net CNAME .
 resolv.flokinet.net CNAME .
 *.resolv.flokinet.net CNAME .
-dns.flux24.net CNAME .
-*.dns.flux24.net CNAME .
 flyzhu.net CNAME .
 *.flyzhu.net CNAME .
 flyzhucloud.net CNAME .
@@ -26954,6 +26956,8 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
+doh.yspv.ru CNAME .
+*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -29788,8 +29792,6 @@ blockmesh.xyz CNAME .
 *.blockmesh.xyz CNAME .
 bolt2s.xyz CNAME .
 *.bolt2s.xyz CNAME .
-boredomarcade.xyz CNAME .
-*.boredomarcade.xyz CNAME .
 newyears.brg2.xyz CNAME .
 *.newyears.brg2.xyz CNAME .
 bridgevpn.xyz CNAME .

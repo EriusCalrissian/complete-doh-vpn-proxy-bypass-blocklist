@@ -8,10 +8,10 @@
 ! Issues: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/issues
 ! Disclaimer: https://github.com/EriusCalrissian/complete-doh-vpn-proxy-bypass-blocklist/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 02 Jan 2027 05:56 UTC
-! Version: 2027.0101.1914.11
+! Last modified: 02 Jan 2027 16:11 UTC
+! Version: 2027.0102.0805.41
 ! Syntax: AdBlock
-! Number of entries: 15427
+! Number of entries: 15428
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -322,7 +322,6 @@
 ||seli-megaknight.aitask.me^
 ||spread-the-gospel.aitask.me^
 ||dns.aixxycode.id^
-||adguard.ajinga.net^
 ||rdjdns.ajraspi.xyz^
 ||dns.akashperera.online^
 ||dns.akbxr.com^
@@ -3069,7 +3068,6 @@
 ||resolv.flokinet.net^
 ||dns.floriantinney.de^
 ||agh.fltn.us^
-||dns.flux24.net^
 ||dns.flwagners.com^
 ||dns.flyer.vn^
 ||dns.flymc.cc^
@@ -5870,6 +5868,7 @@
 ||v22013121930515853.yourvserver.net^
 ||fei.youtop.top^
 ||dus.ysbs.uk^
+||doh.yspv.ru^
 ||op.yt47v.cfd^
 ||dns.ytpom.ru^
 ||dns2.ytpom.ru^
@@ -7313,7 +7312,6 @@
 ||borbgbfx.cc^
 ||borderlessvpn.io^
 ||bore.pub^
-||boredomarcade.xyz^
 ||borisov.page^
 ||botclassic.com^
 ||botvpn.help^
@@ -8510,6 +8508,7 @@
 ||economicalvpn.xyz^
 ||ecoweb-network.com^
 ||edcdco.com^
+||eddyvpn.com^
 ||edf87dd47d352bf3648ab0caf4476ed2.top^
 ||edge-invite.com^
 ||edge-invite.net^
@@ -11498,7 +11497,6 @@
 ||mvipcloud.xyz^
 ||mws-ru-01.live^
 ||mxo4bkqvdityebzvp.xyz^
-||mxvhiahu.com^
 ||mxvszrpta.com^
 ||mxwljsq.com^
 ||my-auto-mechanic.com^
@@ -12529,6 +12527,7 @@
 ||proxylokky.com^
 ||proxymaster.help^
 ||proxymaster.me^
+||proxymefree.com^
 ||proxymesh.com^
 ||proxymgr.com^
 ||proxymint.click^
@@ -12538,6 +12537,7 @@
 ||proxymtprototg.xyz^
 ||proxymule.com^
 ||proxynet.tech^
+||proxyoku.com^
 ||proxyorb.com^
 ||proxypal.net^
 ||proxypatch.com^
@@ -13092,6 +13092,7 @@
 ||sfasoftballcamps.com^
 ||sfcxop.cc^
 ||sfmcut.com^
+||sfsso.cn^
 ||sgbssld.com^
 ||shadeyouvpn.com^
 ||shadowart.online^
@@ -13266,6 +13267,7 @@
 ||softvpn.help^
 ||sohex.xyz^
 ||soho-vpn.org^
+||sokemirror.fyi^
 ||solarsie.com^
 ||solaxy.live^
 ||soldervibe.com^
@@ -13316,7 +13318,6 @@
 ||speedycdn.fun^
 ||speedycdn.space^
 ||speedycdn.xyz^
-||speedyth.com^
 ||spicevpn.com^
 ||spide.network^
 ||spider.cloud^
